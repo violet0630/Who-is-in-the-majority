@@ -1,0 +1,536 @@
+{
+  "expression": {
+    "perceived_majority": {
+      "conditions": [
+        "E0",
+        "EX_KAPPA_0",
+        "EX_KAPPA_15",
+        "EX_THETA_NEG3"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "EX_KAPPA_0",
+            "E0"
+          ],
+          "difference": 0.3262222222222222,
+          "ci95": [
+            0.28666666666666674,
+            0.36444444444444446
+          ],
+          "p_value": 0.00390625,
+          "paired_groups": 9,
+          "p_holm": 0.01171875
+        },
+        {
+          "conditions": [
+            "EX_KAPPA_15",
+            "E0"
+          ],
+          "difference": -0.31688888888888894,
+          "ci95": [
+            -0.3635555555555556,
+            -0.2666666666666667
+          ],
+          "p_value": 0.00390625,
+          "paired_groups": 9,
+          "p_holm": 0.01171875
+        },
+        {
+          "conditions": [
+            "EX_THETA_NEG3",
+            "E0"
+          ],
+          "difference": -0.21688888888888888,
+          "ci95": [
+            -0.26399999999999996,
+            -0.1693333333333333
+          ],
+          "p_value": 0.00390625,
+          "paired_groups": 9,
+          "p_holm": 0.01171875
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "feed_majority": {
+      "conditions": [
+        "E0",
+        "EX_KAPPA_0",
+        "EX_KAPPA_15",
+        "EX_THETA_NEG3"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "EX_KAPPA_0",
+            "E0"
+          ],
+          "difference": 0.22000000000000003,
+          "ci95": [
+            0.20844444444444454,
+            0.2306666666666667
+          ],
+          "p_value": 0.00390625,
+          "paired_groups": 9,
+          "p_holm": 0.01171875
+        },
+        {
+          "conditions": [
+            "EX_KAPPA_15",
+            "E0"
+          ],
+          "difference": -0.3773333333333333,
+          "ci95": [
+            -0.41200000000000003,
+            -0.3453333333333334
+          ],
+          "p_value": 0.00390625,
+          "paired_groups": 9,
+          "p_holm": 0.01171875
+        },
+        {
+          "conditions": [
+            "EX_THETA_NEG3",
+            "E0"
+          ],
+          "difference": -0.24044444444444446,
+          "ci95": [
+            -0.2759999999999999,
+            -0.20088888888888895
+          ],
+          "p_value": 0.00390625,
+          "paired_groups": 9,
+          "p_holm": 0.01171875
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "public_conformity": {
+      "conditions": [
+        "E0",
+        "EX_KAPPA_0",
+        "EX_KAPPA_15",
+        "EX_THETA_NEG3"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "EX_KAPPA_0",
+            "E0"
+          ],
+          "difference": 0.02,
+          "ci95": [
+            0.012444444444444445,
+            0.02711111111111112
+          ],
+          "p_value": 0.0078125,
+          "paired_groups": 9,
+          "p_holm": 0.015625
+        },
+        {
+          "conditions": [
+            "EX_KAPPA_15",
+            "E0"
+          ],
+          "difference": -0.028444444444444446,
+          "ci95": [
+            -0.03555555555555556,
+            -0.020444444444444453
+          ],
+          "p_value": 0.00390625,
+          "paired_groups": 9,
+          "p_holm": 0.01171875
+        },
+        {
+          "conditions": [
+            "EX_THETA_NEG3",
+            "E0"
+          ],
+          "difference": -0.015555555555555557,
+          "ci95": [
+            -0.024444444444444442,
+            -0.007111111111111117
+          ],
+          "p_value": 0.0234375,
+          "paired_groups": 9,
+          "p_holm": 0.0234375
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "opponent_silence": {
+      "conditions": [
+        "E0",
+        "EX_KAPPA_0",
+        "EX_KAPPA_15",
+        "EX_THETA_NEG3"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "EX_KAPPA_0",
+            "E0"
+          ],
+          "difference": 0.011555555555555565,
+          "ci95": [
+            0.007111111111111068,
+            0.017777777777777892
+          ],
+          "p_value": 0.0078125,
+          "paired_groups": 9,
+          "p_holm": 0.0234375
+        },
+        {
+          "conditions": [
+            "EX_KAPPA_15",
+            "E0"
+          ],
+          "difference": -0.01022222222222222,
+          "ci95": [
+            -0.014222222222222247,
+            -0.007111111111111068
+          ],
+          "p_value": 0.0078125,
+          "paired_groups": 9,
+          "p_holm": 0.0234375
+        },
+        {
+          "conditions": [
+            "EX_THETA_NEG3",
+            "E0"
+          ],
+          "difference": -0.005777777777777771,
+          "ci95": [
+            -0.008000000000000007,
+            -0.003555555555555534
+          ],
+          "p_value": 0.01953125,
+          "paired_groups": 9,
+          "p_holm": 0.0234375
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    }
+  },
+  "feedback": {
+    "perceived_majority": {
+      "conditions": [
+        "FB0",
+        "FB_ALPHA001",
+        "FB_BETA5"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "FB_ALPHA001",
+            "FB0"
+          ],
+          "difference": -0.01866666666666665,
+          "ci95": [
+            -0.047111111111111104,
+            0.00888888888888889
+          ],
+          "p_value": 0.3046875,
+          "paired_groups": 9,
+          "p_holm": 0.609375
+        },
+        {
+          "conditions": [
+            "FB_BETA5",
+            "FB0"
+          ],
+          "difference": -0.004888888888888887,
+          "ci95": [
+            -0.028888888888888797,
+            0.0173333333333332
+          ],
+          "p_value": 0.875,
+          "paired_groups": 9,
+          "p_holm": 0.875
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "feed_majority": {
+      "conditions": [
+        "FB0",
+        "FB_ALPHA001",
+        "FB_BETA5"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "FB_ALPHA001",
+            "FB0"
+          ],
+          "difference": -0.04622222222222224,
+          "ci95": [
+            -0.07911111111111124,
+            -0.015111111111111075
+          ],
+          "p_value": 0.0625,
+          "paired_groups": 9,
+          "p_holm": 0.125
+        },
+        {
+          "conditions": [
+            "FB_BETA5",
+            "FB0"
+          ],
+          "difference": 0.019555555555555573,
+          "ci95": [
+            -0.0013333333333332975,
+            0.04222222222222227
+          ],
+          "p_value": 0.28125,
+          "paired_groups": 9,
+          "p_holm": 0.28125
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "public_conformity": {
+      "conditions": [
+        "FB0",
+        "FB_ALPHA001",
+        "FB_BETA5"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "FB_ALPHA001",
+            "FB0"
+          ],
+          "difference": -0.0071111111111111115,
+          "ci95": [
+            -0.012888888888888887,
+            -0.001777777777777774
+          ],
+          "p_value": 0.1015625,
+          "paired_groups": 9,
+          "p_holm": 0.203125
+        },
+        {
+          "conditions": [
+            "FB_BETA5",
+            "FB0"
+          ],
+          "difference": 0.0013333333333333337,
+          "ci95": [
+            -0.004888888888888887,
+            0.007111111111111124
+          ],
+          "p_value": 0.7890625,
+          "paired_groups": 9,
+          "p_holm": 0.7890625
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "opponent_silence": {
+      "conditions": [
+        "FB0",
+        "FB_ALPHA001",
+        "FB_BETA5"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "FB_ALPHA001",
+            "FB0"
+          ],
+          "difference": 0.0017777777777777917,
+          "ci95": [
+            -0.002666666666666706,
+            0.006222222222222351
+          ],
+          "p_value": 0.6015625,
+          "paired_groups": 9,
+          "p_holm": 1.0
+        },
+        {
+          "conditions": [
+            "FB_BETA5",
+            "FB0"
+          ],
+          "difference": -0.0004444444444444325,
+          "ci95": [
+            -0.003555555555555534,
+            0.002666666666666706
+          ],
+          "p_value": 1.0,
+          "paired_groups": 9,
+          "p_holm": 1.0
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    }
+  },
+  "network": {
+    "perceived_majority": {
+      "conditions": [
+        "NW0",
+        "NW_SIN2",
+        "NW_W8"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "NW_SIN2",
+            "NW0"
+          ],
+          "difference": -0.05777777777777787,
+          "ci95": [
+            -0.2604444444444445,
+            0.16755555555555562
+          ],
+          "p_value": 0.5999,
+          "paired": false,
+          "p_holm": 0.5999
+        },
+        {
+          "conditions": [
+            "NW_W8",
+            "NW0"
+          ],
+          "difference": -0.07688888888888895,
+          "ci95": [
+            -0.15866666666666673,
+            0.007555555555555482
+          ],
+          "p_value": 0.0722,
+          "paired": false,
+          "p_holm": 0.1444
+        }
+      ],
+      "paired": false,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment; p_value describes the uncentered bootstrap sign tails conditional on fixed graphs"
+    },
+    "feed_majority": {
+      "conditions": [
+        "NW0",
+        "NW_SIN2",
+        "NW_W8"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "NW_SIN2",
+            "NW0"
+          ],
+          "difference": 0.072888888888889,
+          "ci95": [
+            -0.02533333333333343,
+            0.17688888888888887
+          ],
+          "p_value": 0.156,
+          "paired": false,
+          "p_holm": 0.156
+        },
+        {
+          "conditions": [
+            "NW_W8",
+            "NW0"
+          ],
+          "difference": -0.07600000000000001,
+          "ci95": [
+            -0.13511111111111107,
+            -0.013777777777777667
+          ],
+          "p_value": 0.0161,
+          "paired": false,
+          "p_holm": 0.0322
+        }
+      ],
+      "paired": false,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment; p_value describes the uncentered bootstrap sign tails conditional on fixed graphs"
+    },
+    "public_conformity": {
+      "conditions": [
+        "NW0",
+        "NW_SIN2",
+        "NW_W8"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "NW_SIN2",
+            "NW0"
+          ],
+          "difference": 0.010222222222222216,
+          "ci95": [
+            0.0008888888888888835,
+            0.020444444444444446
+          ],
+          "p_value": 0.037,
+          "paired": false,
+          "p_holm": 0.074
+        },
+        {
+          "conditions": [
+            "NW_W8",
+            "NW0"
+          ],
+          "difference": 0.0008888888888888904,
+          "ci95": [
+            -0.007555555555555558,
+            0.009777777777777778
+          ],
+          "p_value": 0.8711,
+          "paired": false,
+          "p_holm": 0.8711
+        }
+      ],
+      "paired": false,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment; p_value describes the uncentered bootstrap sign tails conditional on fixed graphs"
+    },
+    "opponent_silence": {
+      "conditions": [
+        "NW0",
+        "NW_SIN2",
+        "NW_W8"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "NW_SIN2",
+            "NW0"
+          ],
+          "difference": -0.024000000000000132,
+          "ci95": [
+            -0.05777777777777793,
+            0.007111111111111068
+          ],
+          "p_value": 0.1364,
+          "paired": false,
+          "p_holm": 0.2714
+        },
+        {
+          "conditions": [
+            "NW_W8",
+            "NW0"
+          ],
+          "difference": -0.02488888888888896,
+          "ci95": [
+            -0.059111111111111114,
+            0.006666666666666599
+          ],
+          "p_value": 0.1357,
+          "paired": false,
+          "p_holm": 0.2714
+        }
+      ],
+      "paired": false,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment; p_value describes the uncentered bootstrap sign tails conditional on fixed graphs"
+    }
+  }
+}

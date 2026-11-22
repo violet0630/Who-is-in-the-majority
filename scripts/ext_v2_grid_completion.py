@@ -142,9 +142,15 @@ def run() -> None:
     def execute(job):
         name, graph, repeat = job
         output = OUTPUT / "runs" / f"{name}-g{graph}-r{repeat}"
-        if (output / "result.json").exists():
-            return {"condition": name, "graph": graph, "repeat": repeat,
-                    **json.loads((output / "result.json").read_text(encoding="utf-8"))}
+        retry = 0
+        while True:
+            if (output / "result.json").exists():
+                return {"condition": name, "graph": graph, "repeat": repeat,
+                        **json.loads((output / "result.json").read_text(encoding="utf-8"))}
+            if not (output / "calls.jsonl").exists():
+                break
+            retry += 1
+            output = OUTPUT / "runs" / f"{name}-g{graph}-r{repeat}-retry{retry}"
         if name in NETWORK_NAMES:
             group = _network_group(name, graph, repeat)
         else:
@@ -186,7 +192,13 @@ def analyze() -> None:
         names = sorted({row["condition"] for row in family_rows})
         comparisons = [[name, baseline_name] for name in names]
         if family == "network":
-            inf = {field: unpaired_condition_inference(combined, comparisons) for field in METRICS}
+            inf = {}
+            for field in METRICS:
+                field_rows = [{**row, "summary": {**row["summary"],
+                             "perceived_majority": float(np.mean(
+                                 [m[field] for m in row["metrics"][-5:]]))}}
+                               for row in combined]
+                inf[field] = unpaired_condition_inference(field_rows, comparisons)
         else:
             inf = {field: paired_condition_inference(tail_rows_v2(combined, field), comparisons)
                    for field in METRICS}

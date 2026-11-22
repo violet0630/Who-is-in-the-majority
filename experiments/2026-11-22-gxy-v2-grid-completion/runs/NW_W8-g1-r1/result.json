@@ -1,0 +1,387 @@
+{
+  "branch": "TH",
+  "seed": 54611,
+  "size": 1000,
+  "k": 200,
+  "settings": {
+    "mean_degree": 12,
+    "s_out": 0.35,
+    "s_in": 1.0,
+    "w": 0.8,
+    "fraction": 0.2,
+    "rho": 6,
+    "kappa": 0.5,
+    "gamma": 1,
+    "theta": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "rounds": 15,
+    "llm_workers": 2,
+    "tail_rounds": 5,
+    "window": 2,
+    "read_limit": 11,
+    "cross_fan_comments": true,
+    "community_fractions": [
+      0.15,
+      0.2,
+      0.25,
+      0.4
+    ],
+    "max_comments": 3,
+    "comment_alpha": 1.0,
+    "comment_beta": 9.0,
+    "alpha": 0.05,
+    "beta": 10
+  },
+  "tail_rounds": 5,
+  "summary": {
+    "perceived_majority": 0.372,
+    "feed_majority": 0.5399999999999999,
+    "advocate_perception_bias": 0.29752000000000006,
+    "public_conformity": 0.032,
+    "opponent_silence": 0.784
+  },
+  "metrics": [
+    {
+      "round": 1,
+      "true_support": 0.8,
+      "feed_majority": 0.16,
+      "perceived_majority": 0.16,
+      "perception_bias": -0.24300000000000005,
+      "public_support": 0.24,
+      "opponent_silence": 0.76,
+      "public_conformity": 0,
+      "empty_readers": 3,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.24300000000000005,
+      "public_advocate_stance": 0.0
+    },
+    {
+      "round": 2,
+      "true_support": 0.8,
+      "feed_majority": 0.24,
+      "perceived_majority": 0.26,
+      "perception_bias": -0.25780000000000003,
+      "public_support": 0.2,
+      "opponent_silence": 0.76,
+      "public_conformity": 0.04,
+      "empty_readers": 3,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.25780000000000003,
+      "public_advocate_stance": 0.04
+    },
+    {
+      "round": 3,
+      "true_support": 0.8,
+      "feed_majority": 0.32,
+      "perceived_majority": 0.26,
+      "perception_bias": -0.2634,
+      "public_support": 0.06,
+      "opponent_silence": 0.82,
+      "public_conformity": 0.12,
+      "empty_readers": 2,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.2634,
+      "public_advocate_stance": 0.12
+    },
+    {
+      "round": 4,
+      "true_support": 0.8,
+      "feed_majority": 0.36,
+      "perceived_majority": 0.28,
+      "perception_bias": -0.2684,
+      "public_support": 0.12,
+      "opponent_silence": 0.82,
+      "public_conformity": 0.06,
+      "empty_readers": 2,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.2684,
+      "public_advocate_stance": 0.06
+    },
+    {
+      "round": 5,
+      "true_support": 0.8,
+      "feed_majority": 0.3,
+      "perceived_majority": 0.28,
+      "perception_bias": -0.27420000000000005,
+      "public_support": 0.26,
+      "opponent_silence": 0.72,
+      "public_conformity": 0.02,
+      "empty_readers": 2,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.27420000000000005,
+      "public_advocate_stance": 0.02
+    },
+    {
+      "round": 6,
+      "true_support": 0.8,
+      "feed_majority": 0.36,
+      "perceived_majority": 0.32,
+      "perception_bias": -0.2746,
+      "public_support": 0.14,
+      "opponent_silence": 0.8,
+      "public_conformity": 0.06,
+      "empty_readers": 1,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.27460000000000007,
+      "public_advocate_stance": 0.06
+    },
+    {
+      "round": 7,
+      "true_support": 0.8,
+      "feed_majority": 0.32,
+      "perceived_majority": 0.34,
+      "perception_bias": -0.28,
+      "public_support": 0.18,
+      "opponent_silence": 0.74,
+      "public_conformity": 0.08,
+      "empty_readers": 1,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.28,
+      "public_advocate_stance": 0.08
+    },
+    {
+      "round": 8,
+      "true_support": 0.8,
+      "feed_majority": 0.56,
+      "perceived_majority": 0.3,
+      "perception_bias": -0.2886,
+      "public_support": 0.16,
+      "opponent_silence": 0.78,
+      "public_conformity": 0.06,
+      "empty_readers": 1,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.2886,
+      "public_advocate_stance": 0.06
+    },
+    {
+      "round": 9,
+      "true_support": 0.8,
+      "feed_majority": 0.48,
+      "perceived_majority": 0.34,
+      "perception_bias": -0.28780000000000006,
+      "public_support": 0.18,
+      "opponent_silence": 0.8,
+      "public_conformity": 0.02,
+      "empty_readers": 1,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.28780000000000006,
+      "public_advocate_stance": 0.02
+    },
+    {
+      "round": 10,
+      "true_support": 0.8,
+      "feed_majority": 0.44,
+      "perceived_majority": 0.3,
+      "perception_bias": -0.2902,
+      "public_support": 0.18,
+      "opponent_silence": 0.74,
+      "public_conformity": 0.08,
+      "empty_readers": 0,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.2902,
+      "public_advocate_stance": 0.08
+    },
+    {
+      "round": 11,
+      "true_support": 0.8,
+      "feed_majority": 0.48,
+      "perceived_majority": 0.34,
+      "perception_bias": -0.28840000000000005,
+      "public_support": 0.18,
+      "opponent_silence": 0.8,
+      "public_conformity": 0.02,
+      "empty_readers": 1,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.28840000000000005,
+      "public_advocate_stance": 0.02
+    },
+    {
+      "round": 12,
+      "true_support": 0.8,
+      "feed_majority": 0.6,
+      "perceived_majority": 0.36,
+      "perception_bias": -0.2962,
+      "public_support": 0.18,
+      "opponent_silence": 0.76,
+      "public_conformity": 0.06,
+      "empty_readers": 1,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.2962,
+      "public_advocate_stance": 0.06
+    },
+    {
+      "round": 13,
+      "true_support": 0.8,
+      "feed_majority": 0.62,
+      "perceived_majority": 0.42,
+      "perception_bias": -0.3058,
+      "public_support": 0.22,
+      "opponent_silence": 0.72,
+      "public_conformity": 0.06,
+      "empty_readers": 2,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.30580000000000007,
+      "public_advocate_stance": 0.06
+    },
+    {
+      "round": 14,
+      "true_support": 0.8,
+      "feed_majority": 0.58,
+      "perceived_majority": 0.36,
+      "perception_bias": -0.29900000000000004,
+      "public_support": 0.16,
+      "opponent_silence": 0.82,
+      "public_conformity": 0.02,
+      "empty_readers": 2,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.29900000000000004,
+      "public_advocate_stance": 0.02
+    },
+    {
+      "round": 15,
+      "true_support": 0.8,
+      "feed_majority": 0.42,
+      "perceived_majority": 0.38,
+      "perception_bias": -0.2982,
+      "public_support": 0.18,
+      "opponent_silence": 0.82,
+      "public_conformity": 0,
+      "empty_readers": 2,
+      "advocate_stance": -1,
+      "true_advocate_support": 0.19999999999999996,
+      "advocate_perception_bias": 0.2982000000000001,
+      "public_advocate_stance": 0.0
+    }
+  ],
+  "diagnostics": [
+    {
+      "round": 1,
+      "active_observers": 47,
+      "mean_perceived_advocate": 0.44299999999999995,
+      "mean_feedback_observers": 0.0,
+      "messages": 267
+    },
+    {
+      "round": 2,
+      "active_observers": 47,
+      "mean_perceived_advocate": 0.4578,
+      "mean_feedback_observers": 0.001,
+      "messages": 303
+    },
+    {
+      "round": 3,
+      "active_observers": 48,
+      "mean_perceived_advocate": 0.46340000000000003,
+      "mean_feedback_observers": 0.00014999999999999985,
+      "messages": 305
+    },
+    {
+      "round": 4,
+      "active_observers": 48,
+      "mean_perceived_advocate": 0.46840000000000004,
+      "mean_feedback_observers": 0.00014249999999999986,
+      "messages": 276
+    },
+    {
+      "round": 5,
+      "active_observers": 48,
+      "mean_perceived_advocate": 0.4742,
+      "mean_feedback_observers": -0.0008646250000000003,
+      "messages": 269
+    },
+    {
+      "round": 6,
+      "active_observers": 49,
+      "mean_perceived_advocate": 0.4746,
+      "mean_feedback_observers": -0.0008213937500000002,
+      "messages": 280
+    },
+    {
+      "round": 7,
+      "active_observers": 49,
+      "mean_perceived_advocate": 0.48,
+      "mean_feedback_observers": -0.0020303240625,
+      "messages": 293
+    },
+    {
+      "round": 8,
+      "active_observers": 49,
+      "mean_perceived_advocate": 0.4886,
+      "mean_feedback_observers": -0.0020002364308035715,
+      "messages": 271
+    },
+    {
+      "round": 9,
+      "active_observers": 49,
+      "mean_perceived_advocate": 0.4878,
+      "mean_feedback_observers": -0.0033002246092633937,
+      "messages": 292
+    },
+    {
+      "round": 10,
+      "active_observers": 50,
+      "mean_perceived_advocate": 0.49019999999999997,
+      "mean_feedback_observers": -0.004301880045466891,
+      "messages": 289
+    },
+    {
+      "round": 11,
+      "active_observers": 49,
+      "mean_perceived_advocate": 0.48840000000000006,
+      "mean_feedback_observers": -0.0030867860431935457,
+      "messages": 291
+    },
+    {
+      "round": 12,
+      "active_observers": 49,
+      "mean_perceived_advocate": 0.4962,
+      "mean_feedback_observers": -0.0024324467410338684,
+      "messages": 310
+    },
+    {
+      "round": 13,
+      "active_observers": 48,
+      "mean_perceived_advocate": 0.5058,
+      "mean_feedback_observers": -0.002810824403982175,
+      "messages": 286
+    },
+    {
+      "round": 14,
+      "active_observers": 48,
+      "mean_perceived_advocate": 0.499,
+      "mean_feedback_observers": -0.003836949850449733,
+      "messages": 268
+    },
+    {
+      "round": 15,
+      "active_observers": 48,
+      "mean_perceived_advocate": 0.4982,
+      "mean_feedback_observers": -0.0045451023579272465,
+      "messages": 286
+    }
+  ],
+  "seed_diagnostics": {
+    "illusion": 0.12375,
+    "fan_total": 2716,
+    "fan_union": 906,
+    "baseline_total": 52.34601647184817
+  }
+}
