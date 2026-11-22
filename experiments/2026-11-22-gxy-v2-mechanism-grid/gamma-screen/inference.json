@@ -1,0 +1,276 @@
+{
+  "observer_count": 20,
+  "outcomes": {
+    "perceived_majority": {
+      "conditions": [
+        "G0",
+        "G05",
+        "G1",
+        "G2"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "G0",
+            "G1"
+          ],
+          "difference": 0.01111111111111109,
+          "ci95": [
+            -0.03444444444444439,
+            0.055555555555555414
+          ],
+          "p_value": 0.70703125,
+          "paired_groups": 9,
+          "p_holm": 0.70703125
+        },
+        {
+          "conditions": [
+            "G05",
+            "G1"
+          ],
+          "difference": -0.022222222222222216,
+          "ci95": [
+            -0.05777777777777776,
+            0.01111111111111096
+          ],
+          "p_value": 0.33984375,
+          "paired_groups": 9,
+          "p_holm": 0.6796875
+        },
+        {
+          "conditions": [
+            "G2",
+            "G1"
+          ],
+          "difference": 0.05000000000000003,
+          "ci95": [
+            -0.00555555555555548,
+            0.09888888888888897
+          ],
+          "p_value": 0.1640625,
+          "paired_groups": 9,
+          "p_holm": 0.4921875
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "feed_majority": {
+      "conditions": [
+        "G0",
+        "G05",
+        "G1",
+        "G2"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "G0",
+            "G1"
+          ],
+          "difference": -0.044444444444444425,
+          "ci95": [
+            -0.0922222222222222,
+            -0.0022222222222221255
+          ],
+          "p_value": 0.1875,
+          "paired_groups": 9,
+          "p_holm": 0.1875
+        },
+        {
+          "conditions": [
+            "G05",
+            "G1"
+          ],
+          "difference": -0.05555555555555555,
+          "ci95": [
+            -0.09888888888888892,
+            -0.018888888888888844
+          ],
+          "p_value": 0.0546875,
+          "paired_groups": 9,
+          "p_holm": 0.109375
+        },
+        {
+          "conditions": [
+            "G2",
+            "G1"
+          ],
+          "difference": 0.10222222222222224,
+          "ci95": [
+            0.053333333333333344,
+            0.15444444444444438
+          ],
+          "p_value": 0.03515625,
+          "paired_groups": 9,
+          "p_holm": 0.10546875
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "public_conformity": {
+      "conditions": [
+        "G0",
+        "G05",
+        "G1",
+        "G2"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "G0",
+            "G1"
+          ],
+          "difference": -0.002222222222222222,
+          "ci95": [
+            -0.010000000000000002,
+            0.006666666666666671
+          ],
+          "p_value": 0.875,
+          "paired_groups": 9,
+          "p_holm": 1.0
+        },
+        {
+          "conditions": [
+            "G05",
+            "G1"
+          ],
+          "difference": -0.0011111111111111118,
+          "ci95": [
+            -0.00888888888888889,
+            0.007777777777777776
+          ],
+          "p_value": 1.0,
+          "paired_groups": 9,
+          "p_holm": 1.0
+        },
+        {
+          "conditions": [
+            "G2",
+            "G1"
+          ],
+          "difference": 0.005555555555555555,
+          "ci95": [
+            -0.004444444444444445,
+            0.014444444444444447
+          ],
+          "p_value": 0.4453125,
+          "paired_groups": 9,
+          "p_holm": 1.0
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    },
+    "opponent_silence": {
+      "conditions": [
+        "G0",
+        "G05",
+        "G1",
+        "G2"
+      ],
+      "comparisons": [
+        {
+          "conditions": [
+            "G0",
+            "G1"
+          ],
+          "difference": 0.0011111111111111243,
+          "ci95": [
+            -0.0033333333333331883,
+            0.004444444444444584
+          ],
+          "p_value": 1.0,
+          "paired_groups": 9,
+          "p_holm": 1.0
+        },
+        {
+          "conditions": [
+            "G05",
+            "G1"
+          ],
+          "difference": -0.0011111111111110998,
+          "ci95": [
+            -0.004444444444444473,
+            0.0022222222222222365
+          ],
+          "p_value": 1.0,
+          "paired_groups": 9,
+          "p_holm": 1.0
+        },
+        {
+          "conditions": [
+            "G2",
+            "G1"
+          ],
+          "difference": 0.004444444444444449,
+          "ci95": [
+            -1.1102230246251565e-16,
+            0.008888888888888835
+          ],
+          "p_value": 0.21875,
+          "paired_groups": 9,
+          "p_holm": 0.65625
+        }
+      ],
+      "paired": true,
+      "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+    }
+  },
+  "persistence": {
+    "conditions": [
+      "G0",
+      "G05",
+      "G1",
+      "G2"
+    ],
+    "comparisons": [
+      {
+        "conditions": [
+          "G0",
+          "G1"
+        ],
+        "difference": -0.041111111111111126,
+        "ci95": [
+          -0.0844444444444444,
+          0.007777777777777696
+        ],
+        "p_value": 0.265625,
+        "paired_groups": 9,
+        "p_holm": 0.265625
+      },
+      {
+        "conditions": [
+          "G05",
+          "G1"
+        ],
+        "difference": -0.053333333333333316,
+        "ci95": [
+          -0.11111111111111102,
+          -0.0022222222222222504
+        ],
+        "p_value": 0.09765625,
+        "paired_groups": 9,
+        "p_holm": 0.1953125
+      },
+      {
+        "conditions": [
+          "G2",
+          "G1"
+        ],
+        "difference": 0.08000000000000004,
+        "ci95": [
+          0.026666666666666713,
+          0.13111111111111112
+        ],
+        "p_value": 0.046875,
+        "paired_groups": 9,
+        "p_holm": 0.140625
+      }
+    ],
+    "paired": true,
+    "statistics": "10000 graph-stratified bootstrap draws; 95% CI; Holm adjustment"
+  },
+  "scope": "v2 rules, fixed network/profiles/TH positions, reduced observer screening cohort"
+}

@@ -1,6 +1,7 @@
 """Low-cost v2 mechanism screening for gxy-owned extension parameters."""
 
 import argparse
+import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -24,6 +25,8 @@ from scripts.majority_study import active_bank, load_bank, run_one
 
 PROJECT = Path(__file__).resolve().parents[1]
 OUTPUT = PROJECT / "experiments/2026-11-22-gxy-v2-mechanism-grid" / "gamma-screen"
+CONFIRM_OUTPUT = PROJECT / "experiments/2026-11-22-gxy-v2-mechanism-grid" / "gamma-confirm"
+BASELINE_RESULTS = PROJECT / "experiments/2026-11-21-ext-expression" / "results.json"
 OBSERVER_COUNT = 20
 OBSERVER_SEED_BASE = 20261122
 CONDITIONS = {
@@ -150,11 +153,121 @@ def analyze() -> None:
     write_archive_manifest(OUTPUT)
 
 
+def prepare_confirm() -> None:
+    baseline_protocol = PROJECT / "experiments/2026-11-21-ext-expression" / "protocol.json"
+    if not BASELINE_RESULTS.exists() or not baseline_protocol.exists():
+        raise FileNotFoundError("v2 expression baseline is required for gamma confirmation")
+    protocol = {
+        "experiment": "gxy-v2-mechanism-grid-gamma-confirm",
+        "date": "2026-11-22",
+        "stage": "confirmatory",
+        "observer_count": 50,
+        "fixed_mainline": {"k": 200, "rho": 6, "position": "TH"},
+        "condition": {"label": "gamma=2", "gamma": 2.0},
+        "baseline_source": "experiments/2026-11-21-ext-expression/results.json (E0, gamma=1)",
+        "baseline_sha256": hashlib.sha256(BASELINE_RESULTS.read_bytes()).hexdigest(),
+        "rounds": 15,
+        "tail_rounds": 5,
+        "primary_outcomes": list(METRICS),
+        "statistics": "paired groups; 50-observer confirmation; graph-stratified bootstrap; exact sign-flip",
+        "new_runs": 9,
+        "frozen_input_sha256": frozen_input_hashes(),
+        "runner_sha256": runner_sha256(),
+    }
+    CONFIRM_OUTPUT.mkdir(parents=True, exist_ok=True)
+    path = CONFIRM_OUTPUT / "protocol.json"
+    if path.exists() and json.loads(path.read_text(encoding="utf-8")) != protocol:
+        raise ValueError("Gamma confirmation protocol differs from the frozen protocol")
+    if not path.exists():
+        write_json(path, protocol)
+
+
+def run_confirm() -> None:
+    protocol = json.loads((CONFIRM_OUTPUT / "protocol.json").read_text(encoding="utf-8"))
+    verify_frozen_inputs(protocol)
+    current_baseline_hash = hashlib.sha256(BASELINE_RESULTS.read_bytes()).hexdigest()
+    if current_baseline_hash != protocol["baseline_sha256"]:
+        raise ValueError("v2 expression baseline changed after confirmation freeze")
+    _, bank = load_bank(active_bank())
+    jobs = [(graph, repeat) for graph in range(3) for repeat in range(3)]
+
+    def execute(job):
+        graph, repeat = job
+        group = load_frozen_group(graph, repeat)
+        output = CONFIRM_OUTPUT / "runs" / f"G2-g{graph}-r{repeat}"
+        retry = 0
+        while True:
+            if (output / "result.json").exists():
+                return {"condition": "G2", "graph": graph, "repeat": repeat,
+                        **json.loads((output / "result.json").read_text(encoding="utf-8"))}
+            if not (output / "calls.jsonl").exists():
+                break
+            retry += 1
+            output = CONFIRM_OUTPUT / "runs" / f"G2-g{graph}-r{repeat}-retry{retry}"
+        settings = settings_for("G2")
+        result = run_one(group["network"], group["profiles"], group["advocates"], bank,
+                         settings, group["group_seed"], "TH", output, True)
+        return {"condition": "G2", "graph": graph, "repeat": repeat, **result}
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(execute, jobs))
+    write_json(CONFIRM_OUTPUT / "results.json", results)
+
+
+def analyze_confirm() -> None:
+    protocol = json.loads((CONFIRM_OUTPUT / "protocol.json").read_text(encoding="utf-8"))
+    baseline = json.loads(BASELINE_RESULTS.read_text(encoding="utf-8"))
+    confirm = json.loads((CONFIRM_OUTPUT / "results.json").read_text(encoding="utf-8"))
+    baseline = [{**row, "condition": "G1"} for row in baseline
+                if row["condition"] == "E0"]
+    confirm = [{**row, "condition": "G2"} for row in confirm]
+    if len(baseline) != 9 or len(confirm) != 9:
+        raise ValueError("Gamma confirmation requires nine baseline and nine treatment runs")
+    rows = _rows(baseline + confirm)
+    comparisons = [["G2", "G1"]]
+    inference = {field: paired_condition_inference(tail_rows_v2(rows, field), comparisons)
+                 for field in METRICS}
+    persistence = paired_condition_inference(persistence_rows_v2(rows), comparisons)
+    summary = [{
+        "condition": condition,
+        "label": "gamma=2" if condition == "G2" else "gamma=1 基准",
+        **{field: float(np.mean([row["summary"][field] for row in rows
+                                  if row["condition"] == condition])) for field in METRICS},
+    } for condition in ("G1", "G2")]
+    csv_file(CONFIRM_OUTPUT / "summary.csv", summary)
+    write_json(CONFIRM_OUTPUT / "inference.json", {
+        "observer_count": protocol["observer_count"],
+        "baseline_source": protocol["baseline_source"],
+        "outcomes": inference,
+        "persistence": persistence,
+        "scope": "v2 rules, fixed network/profiles/TH positions, 50-observer confirmation",
+    })
+    lines = [
+        "# gxy v2 机制确认：gamma=2",
+        "",
+        "确认阶段使用 50 名观测者；基准复用 v2 表达实验 E0（gamma=1）的 9 条完整轨迹。",
+        "",
+        "| 条件 | Qill | J | C | S− |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for row in summary:
+        lines.append("| {label} | {perceived_majority:.2%} | {feed_majority:.2%} | "
+                     "{public_conformity:.2%} | {opponent_silence:.2%} |".format(**row))
+    lines.extend(["", "正式结论以 inference.json 的配对区间和 Holm 口径为准。"])
+    (CONFIRM_OUTPUT / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    write_archive_manifest(CONFIRM_OUTPUT)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=("prepare", "run", "analyze"))
+    parser.add_argument("stage", choices=("prepare", "run", "analyze",
+                                           "prepare-confirm", "run-confirm", "analyze-confirm"))
     args = parser.parse_args()
-    {"prepare": prepare, "run": run, "analyze": analyze}[args.stage]()
+    {
+        "prepare": prepare, "run": run, "analyze": analyze,
+        "prepare-confirm": prepare_confirm, "run-confirm": run_confirm,
+        "analyze-confirm": analyze_confirm,
+    }[args.stage]()
 
 
 if __name__ == "__main__":
