@@ -3,7 +3,8 @@ import unittest
 from pathlib import Path
 
 from majority.models import RunConfig
-from scripts.ext_common import (check_archived_protocol, holm, paired_condition_inference,
+from scripts.ext_common import (check_archived_protocol, holm, load_frozen_group,
+                                paired_condition_inference, subsample_observers,
                                 unpaired_condition_inference)
 from scripts.majority_study import coefficients_from
 
@@ -25,6 +26,17 @@ class ExtensionSettingsTests(unittest.TestCase):
     def test_alpha_default_unchanged(self):
         self.assertEqual(RunConfig(rounds=10, alpha=0.05).alpha, 0.05)
         self.assertEqual(RunConfig(rounds=10).alpha, 0.05)
+
+    def test_observer_screening_subset_is_deterministic_and_preserves_topology(self):
+        full = load_frozen_group(0, 0)["network"]
+        reduced_a = subsample_observers(full, 20, seed=123)
+        reduced_b = subsample_observers(full, 20, seed=123)
+        self.assertEqual(len(reduced_a.observers), 20)
+        self.assertEqual(reduced_a.observers, reduced_b.observers)
+        self.assertTrue(reduced_a.observers <= full.observers)
+        self.assertEqual(reduced_a.communities, full.communities)
+        self.assertEqual(reduced_a.following, full.following)
+        self.assertEqual(subsample_observers(full, 50).observers, full.observers)
 
 
 class InferenceTests(unittest.TestCase):

@@ -9,6 +9,9 @@ from random import Random
 
 import numpy as np
 
+from majority.models import Network
+from majority.network import observer_strata
+
 PROJECT = Path(__file__).resolve().parents[1]
 MAIN_ARCHIVE = PROJECT / "experiments/2026-11-16"
 FROZEN_SETTINGS = json.loads((PROJECT / "configs/initialized_20261116.json")
@@ -24,6 +27,38 @@ FROZEN_INPUT_FILES = (
 V2_SETTINGS = {**FROZEN_SETTINGS, "rounds": 15, "tail_rounds": 5,
                "read_limit": 11, "max_comments": 3,
                "comment_alpha": 1.0, "comment_beta": 9.0}
+
+
+def subsample_observers(network: Network, count: int, *, seed: int = 0) -> Network:
+    """Return a deterministic stratified observer subset for low-cost screening.
+
+    The topology, communities, and existing advocate positions remain unchanged;
+    only the observer set is reduced.  Allocation is proportional across the
+    original community/fan-rank strata, so every condition can share the exact
+    same reduced observer cohort.  This is a screening input, not a replacement
+    for the 50-observer confirmatory cohort.
+    """
+    original = network.observers
+    if not 1 <= count <= len(original):
+        raise ValueError("observer subset size must be within the frozen cohort")
+    if count == len(original):
+        return network
+    fan_counts = tuple(len(group) for group in network.fans)
+    strata = [tuple(node for node in group if node in original)
+              for group in observer_strata(network.communities, fan_counts)]
+    strata = [group for group in strata if group]
+    if not strata:
+        raise ValueError("frozen network has no observer strata")
+    total = len(original)
+    quotas = [count * len(group) // total for group in strata]
+    order = sorted(range(len(strata)),
+                   key=lambda index: (-(count * len(strata[index]) % total), index))
+    for index in order[:count - sum(quotas)]:
+        quotas[index] += 1
+    rng = Random(seed)
+    selected = frozenset(node for group, quota in zip(strata, quotas)
+                         for node in rng.sample(group, quota))
+    return Network(network.communities, network.following, selected)
 
 
 def frozen_input_hashes() -> dict:
@@ -70,7 +105,8 @@ def write_json(path: Path, data: object) -> None:
         json.dump(data, stream, ensure_ascii=False, indent=2, allow_nan=False)
 
 
-def load_frozen_group(graph: int, repeat: int) -> dict:
+def load_frozen_group(graph: int, repeat: int, *, observer_count: int | None = None,
+                      observer_seed: int | None = None) -> dict:
     """Main-experiment frozen group; identical network/profiles/TH positions/group seed."""
     from majority.artifacts import load_network
     from majority.models import Profile
@@ -79,6 +115,11 @@ def load_frozen_group(graph: int, repeat: int) -> dict:
     prepared = json.loads(path.read_text(encoding="utf-8"))
     if prepared.get("graph") != graph or prepared.get("repeat") != repeat:
         raise ValueError(f"Positions file {path} does not match requested group {graph}-{repeat}")
+    if observer_count is not None:
+        network = subsample_observers(
+            network, observer_count,
+            seed=(observer_seed if observer_seed is not None else 20261122 + graph * 10 + repeat),
+        )
     return {"graph": graph, "repeat": repeat, "network": network,
             "profiles": tuple(Profile(**row) for row in prepared["profiles"]),
             "advocates": frozenset(prepared["positions"]["TH"]),
