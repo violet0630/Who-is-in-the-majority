@@ -37,6 +37,7 @@ class ExtensionSettingsTests(unittest.TestCase):
         self.assertEqual(reduced_a.communities, full.communities)
         self.assertEqual(reduced_a.following, full.following)
         self.assertEqual(subsample_observers(full, 50).observers, full.observers)
+        self.assertEqual(len(subsample_observers(full, 36, seed=456).observers), 36)
 
 
 class InferenceTests(unittest.TestCase):
