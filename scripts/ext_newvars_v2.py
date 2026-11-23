@@ -13,6 +13,7 @@ import numpy as np
 
 from majority.artifacts import load_network, save_artifact
 from majority.models import Profile
+from majority.llm import load_settings, open_client
 from majority.network import network_statistics
 from scripts.ext_common import (
     V2_SETTINGS, frozen_input_hashes, load_frozen_group, runner_sha256,
@@ -274,6 +275,29 @@ def analyze():
     write_json(OUTPUT / 'inference.json', inference)
     print('Final inference complete for all ten new-variable families')
 
+
+def require_gateway():
+    """Check credit once before starting a pool, without exposing credentials."""
+    config, key = load_settings(PROJECT / '.env')
+    client = open_client(config, key)
+    try:
+        response = client.chat.completions.create(
+            model=config.model,
+            messages=[{'role': 'user', 'content': 'Return {"ready":true} only.'}],
+            max_tokens=30, temperature=0,
+            extra_body={'thinking': {'type': 'disabled'}})
+        if not response.choices or response.choices[0].finish_reason != 'stop':
+            raise RuntimeError('Gateway readiness response was incomplete')
+    except Exception as exc:
+        status_code = getattr(exc, 'status_code', None)
+        if status_code == 402:
+            raise RuntimeError('Gateway HTTP 402: insufficient balance; no experiment jobs started.') from None
+        if status_code is not None:
+            raise RuntimeError(f'Gateway HTTP {status_code}; no experiment jobs started.') from None
+        raise RuntimeError(f'Gateway readiness failed ({type(exc).__name__}); no experiment jobs started.') from None
+    finally:
+        client.close()
+
 def run(workers=4, names=None):
     protocol=json.loads((OUTPUT/'execution_protocol.json').read_text(encoding='utf-8'))
     verify_frozen_inputs(protocol)
@@ -285,6 +309,9 @@ def run(workers=4, names=None):
     if set(selected) - CONDITIONS.keys():
         raise ValueError('Unknown condition selection')
     jobs=[(name,g,r) for name in selected for g in range(3) for r in range(3)]
+    _, missing = collect_results()
+    if any(row['condition'] in selected for row in missing):
+        require_gateway()
     def execute(job):
         name,g,r=job; retry=0
         unit = f'{name}-g{g}-r{r}'

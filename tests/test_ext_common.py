@@ -1,5 +1,7 @@
 import json
 import unittest
+from types import SimpleNamespace
+from unittest.mock import Mock, patch
 from pathlib import Path
 
 from majority.models import RunConfig
@@ -73,6 +75,22 @@ class ExtensionSettingsTests(unittest.TestCase):
                 base.pop(key, None)
                 changed.pop(key, None)
             self.assertEqual(base, changed, name)
+
+    def test_gateway_balance_failure_is_actionable_redacted_and_closes_client(self):
+        from scripts.ext_newvars_v2 import require_gateway
+        class NoBalance(Exception):
+            status_code = 402
+        request = Mock(side_effect=NoBalance('provider detail with sensitive content'))
+        client = SimpleNamespace(chat=SimpleNamespace(completions=SimpleNamespace(create=request)),
+                                 close=Mock())
+        with patch('scripts.ext_newvars_v2.load_settings', return_value=(SimpleNamespace(model='deepseek-v4-flash'), 'local-test-key')):
+            with patch('scripts.ext_newvars_v2.open_client', return_value=client):
+                with self.assertRaisesRegex(RuntimeError, 'HTTP 402.*no experiment jobs started') as caught:
+                    require_gateway()
+        self.assertNotIn('local-test-key', str(caught.exception))
+        self.assertNotIn('sensitive content', str(caught.exception))
+        self.assertEqual(request.call_count, 1)
+        client.close.assert_called_once()
 
 
 class InferenceTests(unittest.TestCase):
