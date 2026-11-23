@@ -18,7 +18,7 @@ from majority.network import network_statistics
 from scripts.ext_common import (
     V2_SETTINGS, frozen_input_hashes, load_frozen_group, runner_sha256,
     paired_condition_inference, tail_rows_v2, unpaired_condition_inference,
-    verify_frozen_inputs, write_archive_manifest, write_json,
+    matches_frozen_hash, verify_frozen_inputs, write_archive_manifest, write_json,
 )
 from scripts.majority_study import (
     active_bank, draw_profiles, load_bank, make_network, network_config,
@@ -137,7 +137,13 @@ def prepare():
     }
     path = OUTPUT / 'execution_protocol.json'
     if path.exists():
-        if json.loads(path.read_text(encoding='utf-8')) != protocol:
+        recorded = json.loads(path.read_text(encoding='utf-8'))
+        sources = recorded.get('source_sha256',{})
+        if (set(sources)==set(protocol['source_sha256']) and
+                all(matches_frozen_hash(PROJECT/relative,expected,allow_text_eol=True)
+                    for relative,expected in sources.items())):
+            protocol['source_sha256']=sources
+        if recorded != protocol:
             raise ValueError('Execution inputs differ from sealed protocol')
     else:
         save_json(path, protocol)
@@ -233,11 +239,15 @@ def audit():
         result = replay_trajectory(path.parent.parent, path.name,
                                    observer_count=36, rounds_count=15, tail_rounds=5)
         return {'condition': row['condition'], 'graph': row['graph'], 'repeat': row['repeat'],
-                'run_path': row['run_path'], **result}
+                'run_path': row['run_path'],
+                'result_sha256': hashlib.sha256((path / 'result.json').read_bytes()).hexdigest(),
+                'trajectory_sha256': hashlib.sha256((path / 'trajectory.jsonl.gz').read_bytes()).hexdigest(),
+                **result}
     with ThreadPoolExecutor(max_workers=4) as pool:
         records = list(pool.map(replay, rows))
     write_json(OUTPUT / 'audit.json', {
         'verified_runs': len(records), 'required_runs': len(CONDITIONS) * 9,
+        'replay_source_sha256': hashlib.sha256((PROJECT/'scripts/audit_extensions.py').read_bytes()).hexdigest(),
         'missing': missing, 'records': records,
         'scope': 'Independent raw trajectory replay of every completed formal unit; incomplete batch is never labelled complete.'})
     print(f'Independently verified {len(records)}/{len(CONDITIONS)*9} formal trajectories')
@@ -302,12 +312,16 @@ def run(workers=4, names=None):
     protocol=json.loads((OUTPUT/'execution_protocol.json').read_text(encoding='utf-8'))
     verify_frozen_inputs(protocol)
     for relative, expected in {**protocol['prepared_sha256'], **protocol['source_sha256']}.items():
-        if hashlib.sha256((PROJECT / relative).read_bytes()).hexdigest() != expected:
+        if not matches_frozen_hash(PROJECT/relative,expected,
+                                   allow_text_eol=relative in protocol['source_sha256']):
             raise ValueError(f'Sealed input changed: {relative}')
     _,bank=load_bank(active_bank())
     selected = list(CONDITIONS) if names is None else names
     if set(selected) - CONDITIONS.keys():
         raise ValueError('Unknown condition selection')
+    # Independent trailing conditions may run in another process. Keep status
+    # files separate; accepted results still come from the frozen unit catalog.
+    suffix = '' if names is None else '.' + '-'.join(selected)
     jobs=[(name,g,r) for name in selected for g in range(3) for r in range(3)]
     _, missing = collect_results()
     if any(row['condition'] in selected for row in missing):
@@ -337,12 +351,12 @@ def run(workers=4, names=None):
         for future in as_completed(futures):
             row = future.result()
             results.append(row)
-            write_json(OUTPUT/'run_progress.json', {
+            write_json(OUTPUT/f'run_progress{suffix}.json', {
                 'returned':len(results),'requested':len(jobs),
                 'complete':sum('error' not in r for r in results),
                 'errors':[r for r in results if 'error' in r]})
     results.sort(key=lambda r: (list(CONDITIONS).index(r['condition']), r['graph'],r['repeat']))
-    write_json(OUTPUT/'last_attempt.json',results)
+    write_json(OUTPUT/f'last_attempt{suffix}.json',results)
     accepted, missing = status()
     if not missing:
         write_json(OUTPUT/'results.json',accepted)

@@ -30,13 +30,13 @@ V2_SETTINGS = {**FROZEN_SETTINGS, "rounds": 15, "tail_rounds": 5,
 
 
 def subsample_observers(network: Network, count: int, *, seed: int = 0) -> Network:
-    """Return a deterministic stratified observer subset for low-cost screening.
+    """Return a deterministic stratified observer subset for a fixed-size experiment.
 
     The topology, communities, and existing advocate positions remain unchanged;
     only the observer set is reduced.  Allocation is proportional across the
     original community/fan-rank strata, so every condition can share the exact
-    same reduced observer cohort.  This is a screening input, not a replacement
-    for the 50-observer confirmatory cohort.
+    same reduced observer cohort.  Changing the size also changes which nodes
+    use LLM rather than local perception, so sizes are distinct model regimes.
     """
     original = network.observers
     if not 1 <= count <= len(original):
@@ -86,6 +86,16 @@ def check_archived_protocol(recorded: dict, expected: dict) -> None:
         raise ValueError("Prepared inputs or experiment settings differ from the archived protocol")
 
 
+def matches_frozen_hash(path: Path, expected: str, *, allow_text_eol: bool = False) -> bool:
+    """Keep recorded seals immutable; optionally accept Git's source EOL conversion."""
+    data = path.read_bytes()
+    candidates = [data]
+    if allow_text_eol:
+        unix = data.replace(b'\r\n', b'\n')
+        candidates.extend((unix, unix.replace(b'\n', b'\r\n')))
+    return any(hashlib.sha256(value).hexdigest() == expected for value in candidates)
+
+
 def verify_frozen_inputs(protocol: dict) -> None:
     """Assert the frozen inputs on disk match the protocol's recorded hashes."""
     recorded = protocol.get("frozen_input_sha256")
@@ -94,7 +104,7 @@ def verify_frozen_inputs(protocol: dict) -> None:
     current = frozen_input_hashes()
     if current != _portable_protocol(protocol)["frozen_input_sha256"]:
         raise ValueError("Frozen inputs changed since protocol freeze; refusing to run")
-    if protocol.get("runner_sha256") != runner_sha256():
+    if not matches_frozen_hash(PROJECT/'scripts/majority_study.py', protocol.get('runner_sha256'), allow_text_eol=True):
         raise ValueError("Runner scripts/majority_study.py changed since protocol freeze")
 
 
@@ -287,6 +297,18 @@ def persistence_rows_v2(rows: list[dict]) -> list[dict]:
             for row in rows]
 
 
+def plateau_start(values, *, tolerance: float = 0.05, minimum_rounds: int = 5):
+    """Descriptive local plateau: all remaining values stay near the final-window mean."""
+    values = np.asarray(values, dtype=float)
+    if len(values) < minimum_rounds:
+        return None
+    target = float(values[-minimum_rounds:].mean())
+    for start in range(len(values) - minimum_rounds + 1):
+        if np.all(np.abs(values[start:] - target) <= tolerance + 1e-12):
+            return start + 1
+    return None
+
+
 def convergence_summary(rows: list[dict], field: str = "perceived_majority",
                         early: int = 5, late: int = 5) -> dict:
     """Summarize early/late movement and last-step stability for a 15-round batch."""
@@ -296,12 +318,20 @@ def convergence_summary(rows: list[dict], field: str = "perceived_majority",
         trajectories = [[metric[field] for metric in row["metrics"]]
                         for row in rows if row["condition"] == condition]
         values = np.asarray(trajectories, dtype=float).mean(axis=0)
+        starts = [value for trajectory in trajectories
+                  if (value := plateau_start(trajectory)) is not None]
         output[condition] = {
             "early_mean": float(values[:early].mean()),
             "late_mean": float(values[-late:].mean()),
             "late_minus_early": float(values[-late:].mean() - values[:early].mean()),
             "final_step_delta": float(values[-1] - values[-2]),
             "mean_abs_last_five_step": float(np.abs(np.diff(values[-late:])).mean()),
+            "mean_curve_plateau_round": plateau_start(values),
+            "plateau_runs": len(starts),
+            "trajectory_count": len(trajectories),
+            "median_run_plateau_round": float(np.median(starts)) if starts else None,
+            "plateau_tolerance": 0.05,
+            "plateau_minimum_rounds": 5,
         }
     return output
 

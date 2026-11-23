@@ -1,6 +1,10 @@
 {
-  "artifacts_scanned": 1193,
+  "artifacts_scanned": 1562,
   "configured_credential_present": false,
+  "credential_field_violations": [],
+  "formal_completed_runs": 351,
+  "raw_completed_runs": 369,
+  "compressed_completed_call_logs": 369,
   "truncated_abandoned_trajectories": [
     "runs/SH28-g0-r0/trajectory.partial.jsonl.gz",
     "runs/SH28-g0-r1/trajectory.partial.jsonl.gz",
@@ -10,5 +14,6 @@
     "runs/SO02-g1-r0-retry1/trajectory.partial.jsonl.gz",
     "runs/SO02-g1-r1/trajectory.partial.jsonl.gz",
     "runs/SO02-g1-r2/trajectory.partial.jsonl.gz"
-  ]
+  ],
+  "scope": "Current archive and all changed source/report/plan files; configured credential and literal authentication-secret fields checked without printing values."
 }

@@ -1,4 +1,7 @@
 import json
+import importlib.util
+import hashlib
+import tempfile
 import unittest
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
@@ -6,7 +9,7 @@ from pathlib import Path
 
 from majority.models import RunConfig
 from scripts.ext_common import (check_archived_protocol, holm, load_frozen_group,
-                                paired_condition_inference, subsample_observers,
+                                paired_condition_inference, plateau_start, convergence_summary, matches_frozen_hash, subsample_observers,
                                 unpaired_condition_inference)
 from scripts.majority_study import coefficients_from
 from scripts.ext_newvars_v2 import group_for, strength_profiles, FAMILY_BASELINES
@@ -20,6 +23,17 @@ def rows(condition, value):
 
 
 class ExtensionSettingsTests(unittest.TestCase):
+    def test_frozen_source_hash_accepts_only_requested_eol_equivalence(self):
+        original=b'value = 1\r\nprint(value)\r\n'
+        expected=hashlib.sha256(original).hexdigest()
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/'source.py'
+            path.write_bytes(original.replace(b'\r\n',b'\n'))
+            self.assertFalse(matches_frozen_hash(path,expected))
+            self.assertTrue(matches_frozen_hash(path,expected,allow_text_eol=True))
+            path.write_bytes(b'value = 2\nprint(value)\n')
+            self.assertFalse(matches_frozen_hash(path,expected,allow_text_eol=True))
+
     def test_coefficients_beta_from_settings(self):
         base = {"theta": [1, 0, -1, 0], "kappa": 0.5, "gamma": 1}
         self.assertEqual(coefficients_from(base).beta, 10.0)          # 缺省回退
@@ -30,7 +44,7 @@ class ExtensionSettingsTests(unittest.TestCase):
         self.assertEqual(RunConfig(rounds=10, alpha=0.05).alpha, 0.05)
         self.assertEqual(RunConfig(rounds=10).alpha, 0.05)
 
-    def test_observer_screening_subset_is_deterministic_and_preserves_topology(self):
+    def test_observer_subset_is_deterministic_and_preserves_topology(self):
         full = load_frozen_group(0, 0)["network"]
         reduced_a = subsample_observers(full, 20, seed=123)
         reduced_b = subsample_observers(full, 20, seed=123)
@@ -94,6 +108,16 @@ class ExtensionSettingsTests(unittest.TestCase):
 
 
 class InferenceTests(unittest.TestCase):
+    def test_flat_average_does_not_imply_individual_trajectory_plateaus(self):
+        ascending=[i/14 for i in range(15)]
+        descending=[1-v for v in ascending]
+        data=[{'condition':'A','metrics':[{'perceived_majority':v} for v in values]}
+              for values in (ascending,descending)]
+        stats=convergence_summary(data)['A']
+        self.assertEqual(stats['mean_curve_plateau_round'],1)
+        self.assertEqual(stats['plateau_runs'],0)
+        self.assertIsNone(plateau_start([0.1,0.2,0.3,0.4]))
+
     def test_paired_inference_matches_sign_flip(self):
         data = rows("A", 0.4) + rows("B", 0.1)
         out = paired_condition_inference(data, [["A", "B"]])   # 列表形式比较对（真实脚本用法）
@@ -133,6 +157,44 @@ class InferenceTests(unittest.TestCase):
         check_archived_protocol(protocol, {**protocol, "runner_sha256": "new"})
         with self.assertRaises(ValueError):
             check_archived_protocol(protocol, {**protocol, "new_runs": 36})
+
+
+class ReportPublicationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        path = Path(__file__).resolve().parents[1] / 'experiments/2026-11-23-gxy-v2-newvars/publishing.py'
+        spec = importlib.util.spec_from_file_location('experiment_publishing', path)
+        cls.publishing = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.publishing)
+
+    def test_native_latex_preserves_command_boundaries_in_paragraphs_and_tables(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'report.md'
+            path.write_text('# Report\n\n$$\nQ=1,\\qquad w=2\n$$\n\n'
+                            '| Metric | Value |\n| --- | --- |\n| $Q$ | $\\alpha$ |\n', encoding='utf-8')
+            converter = self.publishing.XmlReport(path, {})
+            xml = converter.convert()
+            self.assertEqual(converter.math, [r'Q=1,\qquad w=2', 'Q', r'\alpha'])
+            verified = self.publishing.verify_document({'content': xml, 'revision_id': 1}, converter)
+            self.assertEqual(verified['verified_formulas'], 3)
+
+    def test_readback_rejects_changed_formula_or_missing_uploaded_image(self):
+        converter = SimpleNamespace(math=['Q'], images=1, headings=[], tables=0, expected_text='Q')
+        with self.assertRaises(AssertionError):
+            self.publishing.verify_document({'content': '<p><latex>J</latex></p><img src="asset"/>',
+                                             'revision_id': 1}, converter)
+        with self.assertRaises(AssertionError):
+            self.publishing.verify_document({'content': '<p><latex>Q</latex></p><img/>',
+                                             'revision_id': 1}, converter)
+
+    def test_readback_checks_plain_numeric_text_and_native_image_assets(self):
+        converter = SimpleNamespace(math=['Q'], images=1, headings=[], tables=0, expected_text='Q12')
+        document = {'content':'<p><latex>Q</latex>12</p><img id="b1"/>','revision_id':2}
+        verified = self.publishing.verify_document(document, converter, {'b1':'checked-resource'})
+        self.assertEqual(verified['verified_images'],1)
+        changed = {**document,'content':document['content'].replace('12','13')}
+        with self.assertRaises(AssertionError):
+            self.publishing.verify_document(changed, converter, {'b1':'checked-resource'})
 
 
 if __name__ == "__main__":

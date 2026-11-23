@@ -6,7 +6,7 @@ import json
 from collections import Counter
 from itertools import combinations
 from pathlib import Path
-from statistics import mean
+from statistics import mean, pstdev
 
 from scripts.ext_common import holm, verify_archive_manifest
 
@@ -34,6 +34,7 @@ def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rou
     rounds = []
     final_before = final_after = 0.0
     diagnostics = []
+    feedback_states = []
     with gzip.open(root / "runs" / run / "trajectory.jsonl.gz", "rt", encoding="utf-8") as source:
         manifest = json.loads(next(source))
         observers = set(manifest["data"]["network"]["observers"])
@@ -41,7 +42,24 @@ def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rou
         if (manifest["kind"] != "manifest" or len(observers) != observer_count
                 or len(advocates) != 200 or observers & advocates):
             raise ValueError(f"Unexpected frozen population in {run}")
+        network = manifest['data']['network']
+        following = network['following']
+        fans = network['fans']
+        edge_count = sum(map(len, following))
+        labels = network['communities']
+        network_diagnostics = {
+            'edges': edge_count,
+            'mean_following': edge_count / len(following),
+            'following_cv': pstdev(tuple(map(len,following))) / (edge_count / len(following)),
+            'fans_cv': pstdev(tuple(map(len,fans))) / (edge_count / len(fans)),
+            'max_fans': max(map(len, fans)),
+            'cross_community_fraction': sum(labels[i] != labels[j]
+                for i, targets in enumerate(following) for j in targets) / edge_count,
+            'advocate_fan_share': sum(len(fans[i]) for i in advocates) / edge_count,
+        }
         seen = {}
+        read_history = {node: set() for node in observers}
+        author_history = {node: set() for node in observers}
         for line in source:
             entry = json.loads(line)
             if entry["kind"] != "round":
@@ -55,6 +73,9 @@ def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rou
             if len(nodes) != 1000 or len({row["node"] for row in nodes}) != 1000 or rows.keys() != observers:
                 raise ValueError(f"Population changed in {run}, round {number}")
             published = {message["author"]: message["stance"] for message in record["published"]}
+            public_stances = {}
+            for message in messages:
+                public_stances.setdefault(message['author'],set()).add(message['stance'])
             seen.update({message["id"]: message["stance"] for message in record["published"]})
             message_authors = {message['id']: message['author'] for message in messages}
             if number == 1:
@@ -79,6 +100,7 @@ def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rou
                 if before == 1:
                     private_supporters += 1
                     fixed_cohort["contrary"] += published.get(node) == -1
+                    fixed_cohort['any_contrary'] += -1 in public_stances.get(node,set())
                     fixed_cohort["current_supporter_silent"] += node not in published
             assert_equal_metrics(result["metrics"][number - 1], {
                 "perceived_majority": fixed_cohort["Q"] / len(observers),
@@ -94,20 +116,40 @@ def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rou
             reading_count = sum(len(row['reading']['read']) for row in rows.values())
             unique_author_sum = sum(len({authors_seen[mid] for mid in row['reading']['read']})
                                     for row in rows.values())
+            old_messages = 0
+            new_authors = 0
+            for node, row in rows.items():
+                reading = row['reading']['read']
+                current_authors = {authors_seen[mid] for mid in reading}
+                old_messages += sum(mid in read_history[node] for mid in reading)
+                new_authors += len(current_authors - author_history[node])
+                read_history[node].update(reading)
+                author_history[node].update(current_authors)
             authors = {message['author'] for message in messages}
             original_count = sum(message['action'] == 'post' for message in messages)
+            comment_authors = {message['author'] for message in messages if message['action'] != 'post'}
+            notifications = sum(len(row['notifications']) for row in nodes)
+            if notifications != len(messages) - original_count:
+                raise ValueError(f'Comment notification accounting differs in {run}/{number}')
+            feedback_states.append([row['after']['feedback_value'] for row in sorted(nodes,key=lambda r:r['node'])])
             diagnostics.append({
                 'round': number, 'message_count': len(messages),
                 'original_count': original_count, 'comment_count': len(messages) - original_count,
                 'unique_publishing_authors': len(authors),
+                'unique_comment_authors': len(comment_authors),
+                'notification_count': notifications,
                 'repeat_publishing_authors': len(authors & previous_authors),
                 'mean_read_count': reading_count / observer_count,
                 'mean_unique_read_authors': unique_author_sum / observer_count,
+                'mean_new_read_authors': new_authors / observer_count,
+                'previously_read_message_share': old_messages / reading_count if reading_count else 0,
                 'within_round_duplicate_share': (reading_count - unique_author_sum) / reading_count
                                                if reading_count else 0,
                 'minority_message_share': mean(m['stance'] == -1 for m in messages) if messages else 0,
                 'Q_only': fixed_cohort['Q_only'] / observer_count,
                 'J_only': fixed_cohort['J_only'] / observer_count,
+                'any_public_conformity': fixed_cohort['any_contrary'] / private_supporters,
+                'mixed_public_stance_authors': sum(len(values)>1 for values in public_stances.values()),
                 'mean_feedback': mean(row['after']['feedback_value'] for row in rows.values()),
                 'mean_perceived_support': mean(row['after']['perceived_support'] for row in rows.values()),
             })
@@ -122,6 +164,13 @@ def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rou
         average = mean(row[field] for row in result['metrics'][-tail_rounds:])
         if abs(result['summary'][field] - average) > 1e-12:
             raise ValueError(f'Tail summary differs for {field}: {run}')
+    import numpy as np
+    values = np.asarray(feedback_states)
+    past, future = values[:-1].copy(), values[1:].copy()
+    past -= past.mean(axis=0)
+    future -= future.mean(axis=0)
+    denominator = float(np.sqrt(np.sum(past**2)*np.sum(future**2)))
+    feedback_lag1 = float(np.sum(past*future)/denominator) if denominator else None
     return {
         "run": run,
         "tail": {key: count / (observer_count * tail_rounds) for key, count in sorted(tail.items())},
@@ -130,6 +179,9 @@ def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rou
         "round_10_after_oppose_share": final_after,
         'diagnostics': diagnostics,
         'rounds': rounds_count, 'observer_count': observer_count,
+        'feedback_lag1': feedback_lag1,
+        'feedback_lag1_definition': 'All nodes, lag-1 correlation pooled after centering each node separately.',
+        'network_diagnostics': network_diagnostics,
     }
 
 
