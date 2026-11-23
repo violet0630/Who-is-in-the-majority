@@ -1,0 +1,542 @@
+{
+  "complete": 252,
+  "required": 351,
+  "by_condition": {
+    "G0": 9,
+    "G05": 9,
+    "G1": 9,
+    "G2": 9,
+    "SO0": 9,
+    "SO02": 9,
+    "SO05": 9,
+    "SO08": 9,
+    "D6": 9,
+    "D9": 9,
+    "D12": 9,
+    "D18": 9,
+    "W1": 9,
+    "W2": 9,
+    "W3": 9,
+    "W4": 9,
+    "R3": 9,
+    "R5": 9,
+    "R11": 9,
+    "R20": 9,
+    "MC1": 9,
+    "MC2": 9,
+    "MC3": 9,
+    "MC5": 9,
+    "SH19": 9,
+    "SH28": 9,
+    "SH37": 9,
+    "SH55": 9,
+    "SF25": 0,
+    "SF50": 0,
+    "SF75": 0,
+    "SF100": 0,
+    "CF0": 0,
+    "CF1": 0,
+    "CMBASE": 0,
+    "CMUNIFORM": 0,
+    "CMGRAD": 0,
+    "CMEXTREME": 0,
+    "SOBASE": 0
+  },
+  "missing": [
+    {
+      "condition": "SF25",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "SF25",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "SF25",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "SF25",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "SF25",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "SF25",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "SF25",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "SF25",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "SF25",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "SF50",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "SF50",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "SF50",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "SF50",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "SF50",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "SF50",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "SF50",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "SF50",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "SF50",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "SF75",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "SF75",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "SF75",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "SF75",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "SF75",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "SF75",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "SF75",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "SF75",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "SF75",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "SF100",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "SF100",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "SF100",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "SF100",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "SF100",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "SF100",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "SF100",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "SF100",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "SF100",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "CF0",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "CF0",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "CF0",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "CF0",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "CF0",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "CF0",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "CF0",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "CF0",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "CF0",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "CF1",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "CF1",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "CF1",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "CF1",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "CF1",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "CF1",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "CF1",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "CF1",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "CF1",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "CMBASE",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "CMUNIFORM",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "CMGRAD",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "CMEXTREME",
+      "graph": 2,
+      "repeat": 2
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 0,
+      "repeat": 0
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 0,
+      "repeat": 1
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 0,
+      "repeat": 2
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 1,
+      "repeat": 0
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 1,
+      "repeat": 1
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 1,
+      "repeat": 2
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 2,
+      "repeat": 0
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 2,
+      "repeat": 1
+    },
+    {
+      "condition": "SOBASE",
+      "graph": 2,
+      "repeat": 2
+    }
+  ]
+}

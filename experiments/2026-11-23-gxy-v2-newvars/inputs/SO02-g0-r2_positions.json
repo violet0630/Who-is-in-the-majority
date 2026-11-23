@@ -1,0 +1,4641 @@
+{
+  "profiles": [
+    {
+      "baseline": 0.17242095856598447,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.35078663635033097,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.790500207416528e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6020650687566523,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.08704118261636197,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.5558415151488893e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.610906286719178,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8833723706355348,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.2142139982976603e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07445951751138641,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.05554530231692942,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4673658189121694,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00851921726166869,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.11853093940039984,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9575938100660488,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.3390581813940548e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.670623534181535e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.012851835180490451,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.028712851256575758,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.09400730894213129,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.026868687172759833,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.3764832787939258e-07,
+      "strength": 0.4
+    },
+    {
+      "baseline": 6.772517630349511e-09,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10710732174189745,
+      "strength": 0.4
+    },
+    {
+      "baseline": 9.80296128245179e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.5830753903701704e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5032826925491259,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.8369708493771785e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0006640167635113011,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.496116414966016,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.002930456560383664,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.15587245349159157,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.01073582778074115,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.26617901468208516,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4695615407958194,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7256928746918605,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.45120185540435365,
+      "strength": 0.4
+    },
+    {
+      "baseline": 5.598737506101925e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9338308264572232,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.03199083323591105,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.006957298247005861,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.07753665328407083,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.029910238483619275,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.11044323945400078,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1549322509122595,
+      "strength": 0.8
+    },
+    {
+      "baseline": 9.536223703666292e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4408754351806172,
+      "strength": 0.8
+    },
+    {
+      "baseline": 5.569982904091073e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.029089470115733235,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.032248624315595095,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.11111996795493398,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0016668634209224115,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0004006052868706218,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1912656940882077,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3128369415003711,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.08703158138726097,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9926718080040235,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4112922934640201,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5318072078604474,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.06041565534173169,
+      "strength": 0.8
+    },
+    {
+      "baseline": 5.516276575589317e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6087090888433772,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06542443998479121,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8053366178639663,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7298424052308071,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.958192265616946,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7400029889401728,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0021871350597766513,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.16185384376605208,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9723773944159805,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8953235998327662,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.11816506455061479,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.08174333365134112,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.24305981686832004,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7332156665001779,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0015637158954954005,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.049990846993281886,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0015934393254848805,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.002441845234005466,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7829405253310632,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5034952151792892,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9212272144331686,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0001410311922757885,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3939241352582313,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0013840647625434795,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.036338307241537665,
+      "strength": 0.8
+    },
+    {
+      "baseline": 5.19057498702521e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6516926460341314,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.143720688189224,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8401554684285183,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8017071304992451,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6944120654047681,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00016405639119887846,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00026363597657946754,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.24494646132584905,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.031022173913320045,
+      "strength": 0.8
+    },
+    {
+      "baseline": 4.840352676859236e-08,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7386029149555534,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5181217926469998,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.015303023321313008,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.12433765942552953,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.09337983474311429,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.000335978507164952,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.9597516767756306e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.006193333965374532,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.33961225929301,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.181631240458687e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4241899132411044,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.005251166459718918,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00884697712532477,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0051059519939821866,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.11547144582734593,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.013518308769040975,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.036719176177581185,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.033624454512494,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.21409653548099783,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.23037701032672406,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.532616346432322,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.022130669518014883,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01082280283177975,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9986509109160858,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.08819856744618815,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8028225357473183,
+      "strength": 0.8
+    },
+    {
+      "baseline": 3.387312305377875e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.053894625282328204,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0007849910032496296,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9822525739734461,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0025218361822872686,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04104829870605742,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06463782885718991,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07960861567792603,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4369189066999879,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00718471027759006,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3293966893151199,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.24333496996452397,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.08121290182115408,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.36152971473328754,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10863840721622078,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.378490547124469,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0013821417920344232,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.2691374485230797e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.14107713100020272,
+      "strength": 0.8
+    },
+    {
+      "baseline": 6.641525365938672e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0048679530667529785,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.020025506168484784,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2994771090099003,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.092895869516626,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2577508042810182,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.014520197632049153,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.006015187505217483,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01342074148197897,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8625706793621334,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.11311857521407398,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.011422745444058028,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4741392349683541,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.005244869534792826,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07058475202553358,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8594006216782141,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06662858894997103,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0012921960411679107,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.07882928344073085,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9167720528984863,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.2560554314862496e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4006304848689949,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0008503766044434115,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00409474980658329,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4747270360365094,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5478896719577047,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0017628371611151526,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07398962955747423,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2674589140982359,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.48685844714413307,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9100901494804113,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.20499092402147587,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.016298864454308615,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.14093418973147653,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.26093137064023336,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.341501871199412,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.28038055805906187,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.21408587248405084,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.017768232950240978,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.28992629856390906,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.12687473166189286,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5790586914370716,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.13265073118961151,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.013092159718504725,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.4665656183019141e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.012419918978371238,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0002956897400044523,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0007371606429952987,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.2145777315237911e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.043686350024048075,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.12412301462275749,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.010990847246352665,
+      "strength": 0.8
+    },
+    {
+      "baseline": 6.508327415099474e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.02646852357315224,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.016686069522164386,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3103238294577858,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.012821954610188601,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.22106613711061193,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7371087666908236,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00010397594115380397,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0012921357825967424,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.44543146271859485,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.04025083216239442,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.036804639542975,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0020557208673970075,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0032398678925742597,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5137495535249482,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.011713183518679133,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.046779672377759964,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.013377583711497476,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.9341856758958504e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.001078835466515457,
+      "strength": 0.4
+    },
+    {
+      "baseline": 8.760756440361596e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5584785119890657,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.04202361483796201,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0038352951775514647,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.009362269935963709,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5218485933441727,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.04257997334877508,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.08932923233176676,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5744625117792469,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.871638216024295,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.000837332363879134,
+      "strength": 0.8
+    },
+    {
+      "baseline": 2.0928409902610843e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04117545897113836,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.03258258845408375,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04244326856843967,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3780125600877233,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.012181595971530292,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.03346103828285825,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.05217794514200348,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.003032587200198799,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.20354479107965226,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.37440253257510425,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6787301470007319,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.21680314297060294,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.46107954620415303,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6939007198416094,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.11000416984459051,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.09023857432012469,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5158632899851517,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.947416550485254,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01696484801140385,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06177720635274464,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0006985891668795701,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.006462408772918444,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.48737936195706044,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.12898791759949074,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5054017749446064,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7275365836384193,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.07867360964860297,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.016327704143545247,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0631967832314374,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.016441657445688335,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3365679130801822,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.07733251930881531,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.001542136882308874,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01722307144764085,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00012271894976815793,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04893401153696824,
+      "strength": 0.4
+    },
+    {
+      "baseline": 9.39264696608864e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0006991395525174055,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9044478101204614,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.16921033065508626,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.5941965474817714e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5251944219342412,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.4098726602170761e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.018573550914710284,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5097666810996772,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.2823970539222972e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0002615429679198974,
+      "strength": 0.4
+    },
+    {
+      "baseline": 5.193301147838749e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1424222386440261,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9014124337343071,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.32577716727549966,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.16783478274989533,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0005417761507029019,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00018618324657279476,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.002691573955190062,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.29557460417609743,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.021810774516980585,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00018600213175282043,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.08281235678454542,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0017944663734828028,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.34382454236199866,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.05647461726191453,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0002187367026046695,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.016784549867605664,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00947791752374138,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.009636076566841388,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5789830520405351,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.005237414051252577,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1212902339771426,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.46716709398247713,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.24549810960497437,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1580687421762713,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.12058765439607884,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2952493150834672,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5186366110493196,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.13172918533654102,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5526708901473109,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0003614573213783534,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.014051659870319977,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0066853276996481446,
+      "strength": 0.8
+    },
+    {
+      "baseline": 8.283887262518834e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1728172691042322,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.41812021949859374,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.27241304852887605,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0005039878640375294,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00023235727991241653,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7729538672171357,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5146821691393226,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.20680387139971787,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.005852744513628157,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.024373731049411e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0028567315251543115,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0016058502529824872,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00017390721852875065,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.02743518461080665,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.005092062614762961,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.6489770549666865e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.4990858307082006e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00020570006499408047,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.965345738707325,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0006639971294724625,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.07928403814449389,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0010838905059138478,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.23410302436082706,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1825256801409909,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3737203183495695,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.24347793499513454,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0016016532916280617,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0011471274805125295,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.08860492122656528,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.009656951595382312,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0016680681899655752,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.02295357401537851,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10599247930052695,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2739211977609448,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6234243740143639,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.3967131323760155e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.3626661618636802e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0008836537530163793,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8509367659940562,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.06276151531232278,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.256820488871268,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7992660744399226,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.004848269778400563,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0016807653548538937,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10804111997877362,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.484750432778657,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.835717665444272e-09,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00012637366326398677,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.24324969492029866,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.14699234104994535,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0006711419176411594,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.816063760079813,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07841106932707619,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0016016160687977903,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1395950340574285,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.028877750564963077,
+      "strength": 0.4
+    },
+    {
+      "baseline": 8.497265246020934e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.38188429445987976,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.012229789741446909,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0004387107001189449,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.6587117999376857e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.12055243173815604,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9775692757698967,
+      "strength": 0.8
+    },
+    {
+      "baseline": 8.380794094827408e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6490651972167585,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.11862165286757047,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.016303496672514697,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9581951403619569,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.005740677015173432,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7450982819362759,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8328058118713197,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00300562307881474,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.10303118893536727,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00018928385227798188,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9141949241606427,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0004811123364979942,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0010789424580548484,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.018198076749092025,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4334080187953916,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06016957836355676,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04688938921599791,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.013020781199970109,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00016588109077192236,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.005057713115361723,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.12812074418261432,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.002895457734330347,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0015789519404100572,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0038032411542737797,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.16264338554003044,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.02328514001325418,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5324692102032608,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07790510787100094,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.005478939734723945,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07440714568848232,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0028875250562208203,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1385314354742331,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04813211735139576,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7222551818221319,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00117169601835581,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5330010486312613,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8844376861746112,
+      "strength": 0.8
+    },
+    {
+      "baseline": 4.8322602120396066e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.4288482537060153e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8747736505030058,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.20699272620733666,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0010350731556776963,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.21518332442604798,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.339259763312299,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4621619147706177,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.49126186553537915,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.992524166131088,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0035518899345957206,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6295391171903593,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0008704994685562356,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4276331621994459,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.21987675670148718,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00013032783958558743,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00504920097266304,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0017466085928537559,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9854490013376412,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2635730715067701,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.09236550986538736,
+      "strength": 0.8
+    },
+    {
+      "baseline": 4.750704425335713e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5048321409171371,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.934258590435008e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10740946670844669,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.18509030901526016,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.23047852601617497,
+      "strength": 0.8
+    },
+    {
+      "baseline": 5.941566051460195e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3065362697108569,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.08194676658984819,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9242430845281733,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.14289375314031522,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0007277051656287756,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4566933027997926,
+      "strength": 0.8
+    },
+    {
+      "baseline": 3.897862790319123e-08,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.46847829715346945,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.2423682525838494e-15,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9071029035288367,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.12096868874846257,
+      "strength": 0.8
+    },
+    {
+      "baseline": 2.5699753910772586e-11,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.427130529974176,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.02511770456355593,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8288021999810306,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.002627352488665804,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.46513004795725194,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3321654997923335,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06510119118702744,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.42134686778541636,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.11104513873712828,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.16580318013135906,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.725416563962843e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6266470541112896,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.20044889164419594,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.021946753774169145,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7130207400286576,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.012079428823796385,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.002402102113687744,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.016969579601013e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.32056174125604486,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.0036505033075025e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6099499325491132,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.041749589031675964,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8432763990384241,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5962148566168619,
+      "strength": 0.8
+    },
+    {
+      "baseline": 2.023316421753398e-07,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0014012872030814726,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.022115161458920455,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1727765959817969,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.003004222249228993,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5910671503119117,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3397921718674401,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.9012967313804313e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.653416839792826,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6800622133149001,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06075922794495345,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.003878388075886307,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.10674228248027719,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0009748873723212545,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8213143163196669,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.06296442126916818,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0570861144447547,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.000924882371243022,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0018638745838548644,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6480976522472867,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.015703523141977378,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.052885010897328076,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.044412904436993916,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.03108469733189106,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.09934060337643735,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00018009564817569445,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.26474989566371515,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3379170582480253,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0013834419609059366,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.036030629177678374,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.009351833295347079,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00021885334922411675,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7466442077264326,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4967507961991542,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.002975617799351733,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0038645473047700884,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6122325153534156,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.10087975279645384,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.031343561984017575,
+      "strength": 0.4
+    },
+    {
+      "baseline": 9.053035627612869e-07,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5369766831928255,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.22231389011928357,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.000442640157530499,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.08744391811643717,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9104506903316958,
+      "strength": 0.8
+    },
+    {
+      "baseline": 9.827467296251473e-08,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0052620479962014475,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0011881121590106452,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.048592351482416245,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2998116222997368,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0009965756867641696,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.028088464751443575,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.007915367417396353,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2628553398917001,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0359605242839761,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2549576997499315,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00033022951916255656,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9807741136360263,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9972390344416051,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.060566832344524174,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3683338088937452,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.652074122320284e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2532354387155099,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.03320545791529457,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.19593596681925918,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4809874170161214,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0009616068835027156,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5120404418005327,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10381647800778337,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0014297962373930188,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.107516920361032,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.03763912331793148,
+      "strength": 0.4
+    },
+    {
+      "baseline": 8.792634898423142e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.8479973768100357e-10,
+      "strength": 0.8
+    },
+    {
+      "baseline": 3.19839953532314e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0017223486355384028,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.32989599842881673,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00012554202638378144,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7627012872200809,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.041678329440251925,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01619003332871396,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6795009366427465,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.005256602580123239,
+      "strength": 0.8
+    },
+    {
+      "baseline": 9.945220446419323e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9772700456015793,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1331560608499874,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.571721229509053,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8712969769563222,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0011842799034901702,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.002385738866564658,
+      "strength": 0.4
+    },
+    {
+      "baseline": 6.43958960453529e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.005490493460555536,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0003035765266547318,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.036282068565026575,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0058092584281349635,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.949628192089234e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0021923771961928394,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.03231192492251011,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.31961683884673125,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.015536784700419711,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.000800707813693438,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.43458677323241013,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.009569858700915116,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.001273046057475336,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.8656915466556046e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5002242885622735,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.28167558127925185,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06008046761826002,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.02652160026131097,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.09268348445381816,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.21859280312337084,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.005735130435891203,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.056217153633068166,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0711993594426861,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0007010045406358594,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3490229322646073,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0025207443307516363,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.02273514157795164,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.008553994800944343,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1306303461663779,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.01827903725249697,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3982708883996027,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4506920603010442,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.22459293521201262,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0005171167906300051,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5019291506762946,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0005462864010854121,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8996468623589103,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.741968203573011,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6883479413842848,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.005236607527814312,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.06796295245300699,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.029518337935599874,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5698001901067806,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2982832522388401,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.7961963629263447e-08,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6468784276226854,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.11607703032565511,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.17227848801238585,
+      "strength": 0.8
+    },
+    {
+      "baseline": 3.265097608573104e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.005312064033158905,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8318426072815376,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1832763355859452,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5184507189607901,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.030212731443425248,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4299448111044525,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.24101451842660462,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.32916741681056083,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.02886293732432431,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.01890920801216127,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.17075208578699771,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.07394300602774131,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8880280618309848,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00026692550801773443,
+      "strength": 0.4
+    },
+    {
+      "baseline": 9.148255734456697e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5648432268522631,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.885353026521965,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0003040096438624884,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.03734935102319365,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.08113304825496699,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.37156402303344854,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04388562008861114,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.917919711036079,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7894730354880336,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9425291110850536,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.47650215535954,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.21444680530210772,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4405708736618467,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9518972638137787,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.002955455316184292,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.884968819787983,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.001590987977290584,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.14454557244027216,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.14367057392377253,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0740907696524239,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.029909596786103717,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.23083270390926752,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.005088956639726617,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5310293456424059,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.09718970412318709,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4942981761617967,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.519533225645532e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3552549419749634,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0029195031188276946,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.014839311428402809,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4655795024817525,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0018079114540099632,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.32088625918404273,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5786174964151479,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7560441836400975,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.053376274246872364,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0200177975370761,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0002618119750541347,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.04984119808783639,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.48091048543163784,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.010879222399138173,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.000798076215121534,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2564620243721402,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.06941698047719917,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.004742793876499175,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8640509283492696,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.006389294376473008,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5898674439748203,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.532123717303017,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0003185084187114394,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.34248940922220994,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0340756384470501,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.03499227782046299,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.4731982556984207e-07,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.11218157641356875,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5665881106359021,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.002954640844502015,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0025113036733576642,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.000794749583950148,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.049800782793236055,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00021203418027085824,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.12469079097981689,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7197420925886169,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.02278530316801132,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5139558407589034,
+      "strength": 0.4
+    },
+    {
+      "baseline": 8.124203866456242e-08,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2547897258649434,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.25109484403466215,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9203790026128758,
+      "strength": 0.8
+    },
+    {
+      "baseline": 2.4739615496537423e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.104702517819326,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0004135481027749553,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.016292562332867706,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.05934246122326882,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5147717995201901,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.29093367815842597,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.685583966569561e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1276173760541127,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.0074125917362427e-09,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0001985322070531482,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2551304893074325,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.013493900337203754,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.28778839162005515,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0037141282064651103,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5940417906467444,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.008792694214999605,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1300120648401569,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.018131667089252304,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01309955421426814,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.008339293141987168,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.022648791362785407,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.10494733136489018,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.21081783372612947,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0013057665637113314,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0022422260253152425,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.004293932657664921,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9753166286344126,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.05919019860716005,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.06427122076322134,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7343775655654959,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.697550875976701,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5409426758716127,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.007486608585486915,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.18000531937682865,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6469184847192821,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.13231074287858502,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.18910193250639049,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.36154754296964126,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.05105601810020646,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.009867728843769087,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9524817152974071,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2799849358943575,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4002371406700967,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.007200581802007607,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4526766093582921,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5457303518130062,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.012730545021575022,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.879000800771468e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.46072872612587323,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.05707827394562887,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.05410546894760923,
+      "strength": 0.8
+    },
+    {
+      "baseline": 9.908179472496805e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0017233220621233987,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.014101196299281653,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8064764656772947,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3113103322583272,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.901178820887923e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.000598795673541041,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7912018347912589,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.65176421550897,
+      "strength": 0.4
+    },
+    {
+      "baseline": 9.931781014591866e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 8.93349802700537e-09,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0007216961334586137,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9320961508347363,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.45526250886211383,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.008192289304575091,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.20712365059600296,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00013608542974370805,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7246437939981661,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7914209520481146,
+      "strength": 0.8
+    },
+    {
+      "baseline": 4.830792893882321e-07,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.002040747143006009,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5414195519917187,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.004124383531588735,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.27466488482230134,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.14866580740369725,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.37946420151966426,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.19687922646349248,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3637008227653079,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.17204025764202036,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.016675672133826036,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.057852034907058474,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7854247044372075,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9571054010458903,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5055707471225519,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.32797446912332984,
+      "strength": 0.4
+    },
+    {
+      "baseline": 5.4831237909562856e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1324923593773425,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00022250511361495643,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7946592250870002,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.02482032380890023,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5905701719074242,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.02839127979231481,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.001571567747472194,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.15270393718960165,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0003330792596824662,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.010100301920020423,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.450455280763956,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.25326501352538183,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7737644609869834,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.13296390388568458,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0005722263154648142,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.032604645004515445,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7317146597443824,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9953513318252429,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9107294240500128,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5572471712555713,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2125306032249871,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1557936847515285,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.8926092847957576e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.02539998722104717,
+      "strength": 0.8
+    },
+    {
+      "baseline": 8.15792815856572e-09,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.040562277283752786,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.31794899766497187,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8570889537325004,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.013678290920928591,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7629203475282622,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7807264398228411,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.009439118581386238,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5242509825205948,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.598099486763285e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0052494347465210055,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0797162804957539,
+      "strength": 0.4
+    },
+    {
+      "baseline": 3.4891277981670216e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 1.1997680794164162e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.043465048138597764,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04779708904966926,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4038115313264748,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5062848114081947,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0032169066221120254,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.033221245461702756,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1874294469479915,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.013889160914718758,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0032239300056877743,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4392487527821872,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.009941428068521952,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.34522935531572235,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3137777955712896,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5942733622547199,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00035932424860139414,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.614640471270864,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.31567017636700123,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.04578160029506274,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.000743201755822108,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0005199381979842324,
+      "strength": 0.4
+    },
+    {
+      "baseline": 8.928341495573839e-08,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9898873594828297,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.40490246642334643,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.19690676055590087,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.007338084721953964,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.037731151707962624,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.015095733033133888,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6188306023353233,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.02581151418533934,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0006575991854423729,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.17005466270736622,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.013265412603235044,
+      "strength": 0.8
+    },
+    {
+      "baseline": 9.216063042485945e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 4.08976480969904e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5199428991330856,
+      "strength": 0.4
+    },
+    {
+      "baseline": 9.557285365176494e-11,
+      "strength": 0.8
+    },
+    {
+      "baseline": 4.914667324721566e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0006366613630901844,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8514059032267206,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.001547658827717188,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.17037894809633186,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.24562818158713218,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0002707822769055183,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.3002526058527383,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.034166504367658806,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.03758997854707273,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9500859537784764,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.03212456318893329,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.23254373304072562,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.000575672001262031,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0653803928856772,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.029990967343363716,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2325790322845753,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01007174152899119,
+      "strength": 0.8
+    },
+    {
+      "baseline": 3.6055247719916213e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.002763927212990869,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.1453694501149892,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.04293697292392944,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3773264883529958,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.37237957083726175,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.47595124533203026,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.10216763272377927,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00887957081814051,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7706329208478477,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5644598307742804,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.29542378577439166,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5412766135409265,
+      "strength": 0.4
+    },
+    {
+      "baseline": 2.378946506076563e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.001081952023972499,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0016140967991826692,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1641344904977676,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0002770548135467075,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.5168931374074078,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.08279385266634688,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.2391158288809677,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00016953909870075275,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1346662848450273,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.12011204134303906,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.002888314105677679,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3285513090557316,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.34363571882414434,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00016435788055612046,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.4542331328321209,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.027929113363045516,
+      "strength": 0.4
+    },
+    {
+      "baseline": 6.384282595646002e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00625288565975691,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.3338928708773538,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6249253604557254,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6482698546574523,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.004368489829007421,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.01210063136165536,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00010056731866832911,
+      "strength": 0.4
+    },
+    {
+      "baseline": 6.789314689338215e-05,
+      "strength": 0.4
+    },
+    {
+      "baseline": 7.407721449137182e-10,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.042284938846552295,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.004916335057444138,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.026093027224490774,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6227039410382023,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6549919530212504,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.13721368888753946,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.004113486033980833,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.38442769602642507,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7817354187661303,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0034843215786623132,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8009867908041232,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.020059723665131996,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5086090084318756,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07260659866606169,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6891973341137839,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10565090956030596,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07100882399109439,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.002034776436076229,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4201027388904836,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.015096516800465448,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7864194316174935,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.03374113889763838,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0712027486943327,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.007122833234740656,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0486675575325897,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5045732968045137,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.12385518328764379,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07129855463775342,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.05966970566115726,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.21550137855167273,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.8053398954245399,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.17814048906906002,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.042036977266269294,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6963167567432962,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2592693531560791,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.00017805624291181187,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.10950766018684138,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.032237202046135206,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.12600738958875352,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.006494337066007643,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.2413231854277918,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.7080923847682125,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.8739800591538313,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.29071558375707074,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.056318141083387986,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1259964333336054,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.41470803260084665,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0010343662078810896,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.010925698878166653,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.10163412050668207,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.1436520211755543,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.665602187024257,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.878865688476325,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.0029033920737969216,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6796551276195069,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0008785180433925302,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.19603002351161544,
+      "strength": 0.4
+    },
+    {
+      "baseline": 4.820447044405293e-06,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.07764527646348433,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.008910727068008361,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.6618395683362467,
+      "strength": 0.8
+    },
+    {
+      "baseline": 2.252749511781667e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 2.4418247506783923e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.09407407113165811,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.004832586179439815,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.6688619229191417,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.08786586836734926,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.11523654595992008,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.004622701233154833,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.5691974970032153,
+      "strength": 0.4
+    },
+    {
+      "baseline": 1.369679464941178e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.0597351402671007,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.006579948756128014,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.20367866643567678,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.00011410916273511933,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.09197769610205293,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.4081899801787122,
+      "strength": 0.8
+    },
+    {
+      "baseline": 6.069003974827148e-05,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.7461987338939224,
+      "strength": 0.8
+    },
+    {
+      "baseline": 5.599105956883288e-06,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.28681976378850454,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.20083060614050788,
+      "strength": 0.8
+    },
+    {
+      "baseline": 0.9631330638769895,
+      "strength": 0.4
+    },
+    {
+      "baseline": 0.9507038821140454,
+      "strength": 0.8
+    }
+  ],
+  "positions": {
+    "U0": [
+      0,
+      9,
+      11,
+      12,
+      14,
+      20,
+      23,
+      27,
+      28,
+      35,
+      43,
+      44,
+      47,
+      57,
+      60,
+      61,
+      62,
+      63,
+      64,
+      70,
+      83,
+      84,
+      88,
+      92,
+      98,
+      101,
+      105,
+      110,
+      113,
+      114,
+      117,
+      120,
+      123,
+      126,
+      129,
+      136,
+      138,
+      139,
+      143,
+      144,
+      152,
+      177,
+      178,
+      185,
+      197,
+      200,
+      202,
+      207,
+      210,
+      223,
+      227,
+      230,
+      237,
+      238,
+      240,
+      246,
+      252,
+      257,
+      259,
+      261,
+      267,
+      277,
+      285,
+      288,
+      290,
+      294,
+      301,
+      302,
+      305,
+      314,
+      322,
+      323,
+      334,
+      335,
+      337,
+      338,
+      341,
+      342,
+      350,
+      360,
+      385,
+      392,
+      396,
+      398,
+      410,
+      414,
+      423,
+      424,
+      437,
+      440,
+      444,
+      449,
+      450,
+      452,
+      453,
+      459,
+      464,
+      477,
+      478,
+      482,
+      488,
+      489,
+      491,
+      495,
+      496,
+      500,
+      503,
+      516,
+      527,
+      528,
+      533,
+      538,
+      540,
+      547,
+      548,
+      552,
+      559,
+      560,
+      564,
+      566,
+      574,
+      576,
+      581,
+      588,
+      589,
+      590,
+      593,
+      595,
+      596,
+      602,
+      603,
+      608,
+      612,
+      625,
+      626,
+      629,
+      633,
+      634,
+      636,
+      639,
+      648,
+      651,
+      654,
+      666,
+      677,
+      692,
+      704,
+      709,
+      714,
+      715,
+      716,
+      717,
+      725,
+      727,
+      738,
+      746,
+      747,
+      748,
+      751,
+      756,
+      757,
+      762,
+      771,
+      772,
+      782,
+      788,
+      796,
+      797,
+      801,
+      819,
+      820,
+      823,
+      824,
+      828,
+      831,
+      842,
+      849,
+      851,
+      855,
+      857,
+      861,
+      862,
+      865,
+      867,
+      870,
+      874,
+      886,
+      890,
+      901,
+      913,
+      920,
+      925,
+      933,
+      941,
+      946,
+      949,
+      962,
+      966,
+      976,
+      990
+    ],
+    "TH": [
+      2,
+      7,
+      11,
+      12,
+      21,
+      22,
+      24,
+      26,
+      28,
+      39,
+      47,
+      49,
+      51,
+      53,
+      56,
+      66,
+      70,
+      71,
+      72,
+      85,
+      89,
+      100,
+      108,
+      121,
+      136,
+      140,
+      141,
+      145,
+      147,
+      149,
+      154,
+      156,
+      159,
+      165,
+      166,
+      167,
+      170,
+      171,
+      181,
+      186,
+      189,
+      201,
+      205,
+      209,
+      212,
+      215,
+      217,
+      218,
+      227,
+      228,
+      235,
+      239,
+      244,
+      261,
+      268,
+      271,
+      277,
+      278,
+      282,
+      283,
+      284,
+      290,
+      293,
+      295,
+      296,
+      298,
+      304,
+      324,
+      327,
+      337,
+      343,
+      349,
+      357,
+      365,
+      369,
+      376,
+      385,
+      394,
+      396,
+      405,
+      406,
+      408,
+      409,
+      421,
+      428,
+      434,
+      436,
+      437,
+      439,
+      441,
+      446,
+      453,
+      454,
+      455,
+      456,
+      459,
+      474,
+      478,
+      482,
+      487,
+      489,
+      491,
+      496,
+      497,
+      513,
+      514,
+      517,
+      522,
+      523,
+      530,
+      546,
+      552,
+      567,
+      577,
+      596,
+      605,
+      606,
+      608,
+      612,
+      616,
+      623,
+      630,
+      634,
+      639,
+      641,
+      653,
+      654,
+      656,
+      659,
+      664,
+      665,
+      684,
+      686,
+      691,
+      701,
+      709,
+      712,
+      716,
+      718,
+      723,
+      726,
+      727,
+      734,
+      742,
+      755,
+      759,
+      760,
+      763,
+      764,
+      766,
+      774,
+      777,
+      778,
+      793,
+      796,
+      819,
+      823,
+      826,
+      827,
+      835,
+      837,
+      840,
+      842,
+      846,
+      862,
+      863,
+      865,
+      874,
+      875,
+      888,
+      893,
+      895,
+      901,
+      903,
+      904,
+      906,
+      907,
+      909,
+      912,
+      913,
+      920,
+      923,
+      930,
+      931,
+      935,
+      936,
+      941,
+      943,
+      945,
+      946,
+      948,
+      951,
+      956,
+      959,
+      984,
+      987,
+      988,
+      992,
+      994,
+      997
+    ],
+    "TL": [
+      2,
+      6,
+      11,
+      15,
+      26,
+      27,
+      29,
+      31,
+      34,
+      35,
+      41,
+      49,
+      51,
+      56,
+      62,
+      79,
+      82,
+      90,
+      97,
+      101,
+      102,
+      112,
+      114,
+      117,
+      118,
+      120,
+      122,
+      128,
+      131,
+      135,
+      139,
+      145,
+      149,
+      150,
+      162,
+      164,
+      172,
+      174,
+      202,
+      210,
+      211,
+      219,
+      221,
+      222,
+      226,
+      228,
+      231,
+      245,
+      246,
+      254,
+      259,
+      260,
+      261,
+      270,
+      272,
+      290,
+      292,
+      293,
+      304,
+      305,
+      318,
+      322,
+      323,
+      336,
+      339,
+      340,
+      348,
+      351,
+      352,
+      355,
+      370,
+      371,
+      373,
+      377,
+      381,
+      383,
+      387,
+      390,
+      401,
+      412,
+      418,
+      419,
+      424,
+      427,
+      428,
+      430,
+      437,
+      446,
+      451,
+      452,
+      459,
+      463,
+      464,
+      471,
+      474,
+      477,
+      485,
+      488,
+      490,
+      491,
+      497,
+      499,
+      501,
+      504,
+      506,
+      507,
+      518,
+      538,
+      547,
+      554,
+      567,
+      569,
+      570,
+      572,
+      574,
+      576,
+      584,
+      590,
+      593,
+      595,
+      610,
+      615,
+      617,
+      618,
+      619,
+      624,
+      631,
+      635,
+      636,
+      649,
+      658,
+      660,
+      663,
+      666,
+      671,
+      673,
+      674,
+      676,
+      681,
+      690,
+      697,
+      702,
+      704,
+      706,
+      709,
+      712,
+      715,
+      716,
+      727,
+      729,
+      735,
+      738,
+      741,
+      742,
+      766,
+      770,
+      771,
+      773,
+      778,
+      782,
+      783,
+      785,
+      791,
+      795,
+      799,
+      806,
+      807,
+      808,
+      811,
+      815,
+      816,
+      819,
+      821,
+      823,
+      824,
+      844,
+      849,
+      864,
+      865,
+      870,
+      877,
+      881,
+      882,
+      886,
+      902,
+      912,
+      921,
+      925,
+      927,
+      931,
+      939,
+      941,
+      960,
+      963,
+      967,
+      973,
+      981,
+      984,
+      995,
+      999
+    ]
+  },
+  "diagnostics": {
+    "U0": {
+      "illusion": 0.0075,
+      "fan_total": 2512,
+      "fan_union": 896,
+      "baseline_total": 45.12942558769088,
+      "observer_illusion": 0.0,
+      "advocate_strong_count": 97,
+      "initial_expected_advocate_speakers": 81.68691796022486
+    },
+    "TH": {
+      "illusion": 0.12375,
+      "fan_total": 2572,
+      "fan_union": 900,
+      "baseline_total": 44.8947503060025,
+      "observer_illusion": 0.1388888888888889,
+      "advocate_strong_count": 97,
+      "initial_expected_advocate_speakers": 81.96231455556396
+    },
+    "TL": {
+      "illusion": 0.0,
+      "fan_total": 2453,
+      "fan_union": 910,
+      "baseline_total": 45.086846948592466,
+      "observer_illusion": 0.0,
+      "advocate_strong_count": 97,
+      "initial_expected_advocate_speakers": 80.03943330621719
+    }
+  }
+}

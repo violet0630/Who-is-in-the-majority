@@ -7,6 +7,7 @@ from scripts.ext_common import (check_archived_protocol, holm, load_frozen_group
                                 paired_condition_inference, subsample_observers,
                                 unpaired_condition_inference)
 from scripts.majority_study import coefficients_from
+from scripts.ext_newvars_v2 import group_for, strength_profiles, FAMILY_BASELINES
 
 
 def rows(condition, value):
@@ -38,6 +39,40 @@ class ExtensionSettingsTests(unittest.TestCase):
         self.assertEqual(reduced_a.following, full.following)
         self.assertEqual(subsample_observers(full, 50).observers, full.observers)
         self.assertEqual(len(subsample_observers(full, 36, seed=456).observers), 36)
+
+    def test_strength_intervention_preserves_frozen_environment_and_is_nested(self):
+        base = group_for('G1', 0, 0)
+        groups = [group_for(name, 0, 0) for name in ('SF25', 'SF50', 'SF75', 'SF100')]
+        previous = set()
+        for group, fraction in zip(groups, (.25, .5, .75, 1.0)):
+            self.assertEqual(group['network'], base['network'])
+            self.assertEqual(group['advocates'], base['advocates'])
+            self.assertEqual(group['seed'], base['seed'])
+            self.assertEqual([p.baseline for p in group['profiles']],
+                             [p.baseline for p in base['profiles']])
+            strong = {i for i, p in enumerate(group['profiles']) if p.strength == .8}
+            self.assertEqual(len(strong), round(1000 * fraction))
+            self.assertTrue(previous <= strong)
+            previous = strong
+        self.assertEqual(groups[1]['profiles'], base['profiles'])
+        self.assertEqual(strength_profiles(base['profiles'], .5, 123), base['profiles'])
+
+    def test_new_variable_baselines_match_the_changed_dimension(self):
+        from scripts.ext_newvars_v2 import settings_for, CONDITIONS
+        fields = {'gamma': ['gamma'], 's_out': ['s_out'], 'mean_degree': ['mean_degree'],
+                  'window': ['window'], 'read_limit': ['read_limit'],
+                  'max_comments': ['max_comments'], 'comment_share': ['comment_alpha', 'comment_beta'],
+                  'strong_fraction': ['strong_fraction'],
+                  'cross_fan_comments': ['cross_fan_comments'],
+                  'community_fractions': ['community_fractions']}
+        for name, condition in CONDITIONS.items():
+            family = condition['family']
+            base = settings_for(FAMILY_BASELINES[family])
+            changed = settings_for(name)
+            for key in fields[family]:
+                base.pop(key, None)
+                changed.pop(key, None)
+            self.assertEqual(base, changed, name)
 
 
 class InferenceTests(unittest.TestCase):

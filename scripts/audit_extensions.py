@@ -27,17 +27,19 @@ def assert_equal_metrics(original, replay, run, number):
             raise ValueError(f"{run}, round {number}: {metric} replay differs")
 
 
-def replay_trajectory(root, run):
+def replay_trajectory(root, run, *, observer_count=50, rounds_count=10, tail_rounds=3):
     result = load(root / "runs" / run / "result.json")
     flip_counts = Counter()
     tail = Counter()
     rounds = []
     final_before = final_after = 0.0
+    diagnostics = []
     with gzip.open(root / "runs" / run / "trajectory.jsonl.gz", "rt", encoding="utf-8") as source:
         manifest = json.loads(next(source))
         observers = set(manifest["data"]["network"]["observers"])
         advocates = set(manifest["data"]["advocates"])
-        if manifest["kind"] != "manifest" or len(observers) != 50 or len(advocates) != 200 or observers & advocates:
+        if (manifest["kind"] != "manifest" or len(observers) != observer_count
+                or len(advocates) != 200 or observers & advocates):
             raise ValueError(f"Unexpected frozen population in {run}")
         seen = {}
         for line in source:
@@ -48,11 +50,17 @@ def replay_trajectory(root, run):
             number = record["round"]
             rounds.append(number)
             nodes = record["nodes"]
+            messages = record['published']
             rows = {row["node"]: row for row in nodes if row["node"] in observers}
             if len(nodes) != 1000 or len({row["node"] for row in nodes}) != 1000 or rows.keys() != observers:
                 raise ValueError(f"Population changed in {run}, round {number}")
             published = {message["author"]: message["stance"] for message in record["published"]}
             seen.update({message["id"]: message["stance"] for message in record["published"]})
+            message_authors = {message['id']: message['author'] for message in messages}
+            if number == 1:
+                authors_seen = {}
+                previous_authors = set()
+            authors_seen.update(message_authors)
             fixed_cohort = Counter()
             private_supporters = 0
             for node, row in rows.items():
@@ -80,18 +88,48 @@ def replay_trajectory(root, run):
             }, run, number)
             if any(row["before"]["stance"] != row["after"]["stance"] and row["node"] not in observers for row in nodes):
                 raise ValueError(f"Non-observer changed private stance in {run}")
-            if number >= 8:
+            if not manifest['data'].get('private_update', False):
+                if any(row['before']['stance'] != row['after']['stance'] for row in nodes):
+                    raise ValueError(f'Private stance changed in fixed-stance run {run}')
+            reading_count = sum(len(row['reading']['read']) for row in rows.values())
+            unique_author_sum = sum(len({authors_seen[mid] for mid in row['reading']['read']})
+                                    for row in rows.values())
+            authors = {message['author'] for message in messages}
+            original_count = sum(message['action'] == 'post' for message in messages)
+            diagnostics.append({
+                'round': number, 'message_count': len(messages),
+                'original_count': original_count, 'comment_count': len(messages) - original_count,
+                'unique_publishing_authors': len(authors),
+                'repeat_publishing_authors': len(authors & previous_authors),
+                'mean_read_count': reading_count / observer_count,
+                'mean_unique_read_authors': unique_author_sum / observer_count,
+                'within_round_duplicate_share': (reading_count - unique_author_sum) / reading_count
+                                               if reading_count else 0,
+                'minority_message_share': mean(m['stance'] == -1 for m in messages) if messages else 0,
+                'Q_only': fixed_cohort['Q_only'] / observer_count,
+                'J_only': fixed_cohort['J_only'] / observer_count,
+                'mean_feedback': mean(row['after']['feedback_value'] for row in rows.values()),
+                'mean_perceived_support': mean(row['after']['perceived_support'] for row in rows.values()),
+            })
+            previous_authors = authors
+            if number > rounds_count - tail_rounds:
                 tail.update(fixed_cohort)
             final_before = mean(row["before"]["stance"] == -1 for row in nodes)
             final_after = mean(row["after"]["stance"] == -1 for row in nodes)
-    if rounds != list(range(1, 11)):
+    if rounds != list(range(1, rounds_count + 1)):
         raise ValueError(f"Incomplete or duplicate rounds in {run}")
+    for field in METRICS:
+        average = mean(row[field] for row in result['metrics'][-tail_rounds:])
+        if abs(result['summary'][field] - average) > 1e-12:
+            raise ValueError(f'Tail summary differs for {field}: {run}')
     return {
         "run": run,
-        "tail": {key: count / 150 for key, count in sorted(tail.items())},
+        "tail": {key: count / (observer_count * tail_rounds) for key, count in sorted(tail.items())},
         "flips": dict(flip_counts),
         "round_10_before_oppose_share": final_before,
         "round_10_after_oppose_share": final_after,
+        'diagnostics': diagnostics,
+        'rounds': rounds_count, 'observer_count': observer_count,
     }
 
 

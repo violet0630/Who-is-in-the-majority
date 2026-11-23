@@ -336,7 +336,8 @@ def network_config(size, settings):
     return NetworkConfig(community_sizes=tuple(round(size * x) for x in fractions),
                          s_out=settings.get("s_out", 0.35), s_in=settings["s_in"],
                          between_weight=settings["w"], expected_edges=edges,
-                         edge_range=(round(edges * 0.95), round(edges * 1.05)), observer_count=50)
+                         edge_range=(round(edges * 0.95), round(edges * 1.05)),
+                         observer_count=settings.get("observer_count", 50))
 
 
 def coefficients_from(settings):
