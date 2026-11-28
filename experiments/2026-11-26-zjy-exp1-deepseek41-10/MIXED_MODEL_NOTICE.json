@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-27",
+  "user_explicitly_authorized": true,
+  "historical": "deepseek-v4.1-flash",
+  "future_requests": "glm-5.3-flash",
+  "preserve_completed_trajectories": true,
+  "preserve_successful_decisions": true,
+  "interpretation": "Mixed models within resumed trajectories; not a uniform-model replication"
+}

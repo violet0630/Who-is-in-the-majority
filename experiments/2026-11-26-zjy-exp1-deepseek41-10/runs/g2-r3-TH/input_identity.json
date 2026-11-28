@@ -1,0 +1,12 @@
+{
+  "task_id": "g2-r3-TH",
+  "graph": 2,
+  "repeat": 3,
+  "branch": "TH",
+  "group_seed": 18023,
+  "network": "experiments/2026-11-16/03_positions/network-2.json",
+  "prepared": "inputs/g2-r3_positions.json",
+  "prepared_sha256": "175ad9c515921e4f8cda07c12c295a9e4d7b98f078548e3f2b72ffabc4b6f21d",
+  "phase": "technical_trial",
+  "paired_position_valid": true
+}

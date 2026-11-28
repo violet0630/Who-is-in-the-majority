@@ -1,0 +1,50 @@
+g1-r3-TL round=1/10 Q=0.100 J=0.100
+g1-r3-TL round=2/10 Q=0.160 J=0.180
+g1-r3-TL round=3/10 Q=0.140 J=0.240
+g1-r3-TL round=4/10 Q=0.160 J=0.340
+g1-r3-TL round=5/10 Q=0.180 J=0.380
+Traceback (most recent call last):
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\run_exp1_positions_deepseek41_10.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\run_exp1_positions_deepseek41_10.py", line 171, in main
+    result=run_one(network,tuple(Profile(**p) for p in data['profiles']),frozenset(data['positions'][task['branch']]),
+        bank,frozen['settings'],task['group_seed'],task['branch'],output,True)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 591, in run_one
+    try:
+    
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\majority\simulation.py", line 157, in run
+    yield self.step()
+          ~~~~~~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\majority\simulation.py", line 134, in step
+    results = dict(zip(active, pool.map(self.perception.estimate, requests)))
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 179, in estimate
+    return self.llm.estimate(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 345, in estimate
+    def __init__(self, chat, topic, scenario, run_id):
+                                     ^^^^^^^^^^^^^^^^^
+        self.chat, self.topic, self.scenario, self.run_id = chat, topic, scenario, run_id
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    
+    
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 237, in request
+    def decision(key):
+    
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 310, in _request_once
+    provider_code = body.get("code") if isinstance(body, dict) else None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+majority.llm.LLMValidationError: Incomplete response

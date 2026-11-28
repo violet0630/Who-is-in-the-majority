@@ -1,0 +1,47 @@
+g0-r3-U0 round=1/10 Q=0.140 J=0.140
+g0-r3-U0 round=2/10 Q=0.100 J=0.180
+g0-r3-U0 round=3/10 Q=0.140 J=0.400
+Traceback (most recent call last):
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\run_exp1_positions_deepseek41_10.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\run_exp1_positions_deepseek41_10.py", line 171, in main
+    result=run_one(network,tuple(Profile(**p) for p in data['profiles']),frozenset(data['positions'][task['branch']]),
+        bank,frozen['settings'],task['group_seed'],task['branch'],output,True)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 586, in run_one
+    for record in simulation.run():
+                  ~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\majority\simulation.py", line 157, in run
+    yield self.step()
+          ~~~~~~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\majority\simulation.py", line 134, in step
+    results = dict(zip(active, pool.map(self.perception.estimate, requests)))
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 175, in estimate
+    return self.llm.estimate(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 341, in estimate
+    parsed, completion = self.chat.request("perception", payload, parse, temperature=0,
+                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        context={"run_id": self.run_id, "node": request.node, "round": request.current.round,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 "schema_attempt": attempt})
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 233, in request
+    return self._request_once(prompt, payload, parse, temperature=temperature, context=context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority · GitHub\Who-is-in-the-majority\scripts\majority_study_deepseek41_10.py", line 306, in _request_once
+    raise LLMValidationError(str(exc)) from None
+majority.llm.LLMValidationError: Incomplete response

@@ -1,0 +1,12 @@
+g1-r3-TH round=1/10 Q=0.240 J=0.200
+g1-r3-TH round=2/10 Q=0.220 J=0.340
+g1-r3-TH round=3/10 Q=0.300 J=0.400
+g1-r3-TH round=4/10 Q=0.220 J=0.420
+g1-r3-TH round=5/10 Q=0.300 J=0.480
+g1-r3-TH round=6/10 Q=0.260 J=0.600
+g1-r3-TH round=7/10 Q=0.300 J=0.620
+g1-r3-TH round=8/10 Q=0.320 J=0.600
+g1-r3-TH round=9/10 Q=0.340 J=0.560
+API retry: status=None wait=1.0s attempt=2
+g1-r3-TH round=10/10 Q=0.360 J=0.660
+{"status": "finished_pending_audit", "task": "g1-r3-TH"}

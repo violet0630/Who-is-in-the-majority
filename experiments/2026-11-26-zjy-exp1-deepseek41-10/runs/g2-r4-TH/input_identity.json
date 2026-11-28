@@ -1,0 +1,12 @@
+{
+  "task_id": "g2-r4-TH",
+  "graph": 2,
+  "repeat": 4,
+  "branch": "TH",
+  "group_seed": 18024,
+  "network": "experiments/2026-11-16/03_positions/network-2.json",
+  "prepared": "inputs/g2-r4_positions.json",
+  "prepared_sha256": "87b9d3fdfd62cbc3a7be48e2c04c6895ef2826b3eeae56fbc9f32fd03b537f34",
+  "phase": "remaining",
+  "paired_position_valid": true
+}
