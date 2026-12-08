@@ -1,0 +1,396 @@
+{
+  "description": "v2 十六变量网格:60 个唯一条件(既有变量 50 观察者、新增变量 36 观察者),每条件 3 网×3 种子=9 条,共 540 条十五轮轨迹;网络类家族(s_out/mean_degree/community_fractions)各档独立网络",
+  "networks": {
+    "mode": "generate"
+  },
+  "bank": "experiments/2026-11-16/01_texts_50/bank.json",
+  "graphs": 3,
+  "repeats": 3,
+  "seeds": {
+    "network": {
+      "base": 61000,
+      "stride": 10,
+      "per": "condition_graph"
+    },
+    "profiles": {
+      "base": 62000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "position": {
+      "base": 63000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "group": {
+      "base": 64000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    }
+  },
+  "conditions": [
+    {
+      "name": "E0"
+    },
+    {
+      "name": "E1",
+      "theta": [
+        1,
+        0,
+        -2,
+        0
+      ]
+    },
+    {
+      "name": "E2",
+      "theta": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "E3",
+      "kappa": 1.0
+    },
+    {
+      "name": "FB0"
+    },
+    {
+      "name": "FB1",
+      "beta": 0
+    },
+    {
+      "name": "FB2",
+      "beta": 50
+    },
+    {
+      "name": "FB3",
+      "alpha": 0.1
+    },
+    {
+      "name": "FB4",
+      "alpha": 0.5
+    },
+    {
+      "name": "NW0"
+    },
+    {
+      "name": "NW1",
+      "s_in": 0.5
+    },
+    {
+      "name": "NW2",
+      "s_in": 1.5
+    },
+    {
+      "name": "NW3",
+      "w": 0.05
+    },
+    {
+      "name": "NW4",
+      "w": 0.5
+    },
+    {
+      "name": "EX_THETA_NEG3",
+      "theta": [
+        1,
+        0,
+        -3,
+        0
+      ]
+    },
+    {
+      "name": "EX_KAPPA_0",
+      "kappa": 0.0
+    },
+    {
+      "name": "EX_KAPPA_15",
+      "kappa": 1.5
+    },
+    {
+      "name": "FB_BETA5",
+      "beta": 5.0
+    },
+    {
+      "name": "FB_ALPHA001",
+      "alpha": 0.01
+    },
+    {
+      "name": "NW_SIN2",
+      "s_in": 2.0
+    },
+    {
+      "name": "NW_W8",
+      "w": 0.8
+    },
+    {
+      "name": "G0",
+      "gamma": 0.0,
+      "observer_count": 36
+    },
+    {
+      "name": "G05",
+      "gamma": 0.5,
+      "observer_count": 36
+    },
+    {
+      "name": "G1",
+      "gamma": 1.0,
+      "observer_count": 36,
+      "alias": "E0"
+    },
+    {
+      "name": "G2",
+      "gamma": 2.0,
+      "observer_count": 36
+    },
+    {
+      "name": "SO0",
+      "s_out": 0.0,
+      "observer_count": 36
+    },
+    {
+      "name": "SO02",
+      "s_out": 0.2,
+      "observer_count": 36
+    },
+    {
+      "name": "SOBASE",
+      "s_out": 0.35,
+      "observer_count": 36
+    },
+    {
+      "name": "SO05",
+      "s_out": 0.5,
+      "observer_count": 36
+    },
+    {
+      "name": "SO08",
+      "s_out": 0.8,
+      "observer_count": 36
+    },
+    {
+      "name": "D6",
+      "mean_degree": 6,
+      "observer_count": 36
+    },
+    {
+      "name": "D9",
+      "mean_degree": 9,
+      "observer_count": 36
+    },
+    {
+      "name": "D12",
+      "mean_degree": 12,
+      "observer_count": 36
+    },
+    {
+      "name": "D18",
+      "mean_degree": 18,
+      "observer_count": 36
+    },
+    {
+      "name": "W1",
+      "window": 1,
+      "observer_count": 36
+    },
+    {
+      "name": "W2",
+      "window": 2,
+      "observer_count": 36,
+      "alias": "E0"
+    },
+    {
+      "name": "W3",
+      "window": 3,
+      "observer_count": 36
+    },
+    {
+      "name": "W4",
+      "window": 4,
+      "observer_count": 36
+    },
+    {
+      "name": "R3",
+      "read_limit": 3,
+      "observer_count": 36
+    },
+    {
+      "name": "R5",
+      "read_limit": 5,
+      "observer_count": 36
+    },
+    {
+      "name": "R11",
+      "read_limit": 11,
+      "observer_count": 36,
+      "alias": "E0"
+    },
+    {
+      "name": "R20",
+      "read_limit": 20,
+      "observer_count": 36
+    },
+    {
+      "name": "MC1",
+      "max_comments": 1,
+      "observer_count": 36
+    },
+    {
+      "name": "MC2",
+      "max_comments": 2,
+      "observer_count": 36
+    },
+    {
+      "name": "MC3",
+      "max_comments": 3,
+      "observer_count": 36,
+      "alias": "E0"
+    },
+    {
+      "name": "MC5",
+      "max_comments": 5,
+      "observer_count": 36
+    },
+    {
+      "name": "SH19",
+      "comment_alpha": 1.0,
+      "comment_beta": 9.0,
+      "observer_count": 36,
+      "alias": "E0"
+    },
+    {
+      "name": "SH28",
+      "comment_alpha": 2.0,
+      "comment_beta": 8.0,
+      "observer_count": 36
+    },
+    {
+      "name": "SH37",
+      "comment_alpha": 3.0,
+      "comment_beta": 7.0,
+      "observer_count": 36
+    },
+    {
+      "name": "SH55",
+      "comment_alpha": 5.0,
+      "comment_beta": 5.0,
+      "observer_count": 36
+    },
+    {
+      "name": "SF25",
+      "strong_fraction": 0.25,
+      "observer_count": 36
+    },
+    {
+      "name": "SF50",
+      "strong_fraction": 0.5,
+      "observer_count": 36,
+      "alias": "E0"
+    },
+    {
+      "name": "SF75",
+      "strong_fraction": 0.75,
+      "observer_count": 36
+    },
+    {
+      "name": "SF100",
+      "strong_fraction": 1.0,
+      "observer_count": 36
+    },
+    {
+      "name": "CF0",
+      "cross_fan_comments": false,
+      "observer_count": 36
+    },
+    {
+      "name": "CF1",
+      "cross_fan_comments": true,
+      "observer_count": 36,
+      "alias": "E0"
+    },
+    {
+      "name": "CMBASE",
+      "community_fractions": [
+        0.15,
+        0.2,
+        0.25,
+        0.4
+      ],
+      "observer_count": 36
+    },
+    {
+      "name": "CMUNIFORM",
+      "community_fractions": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "observer_count": 36
+    },
+    {
+      "name": "CMGRAD",
+      "community_fractions": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "observer_count": 36
+    },
+    {
+      "name": "CMEXTREME",
+      "community_fractions": [
+        0.05,
+        0.15,
+        0.3,
+        0.5
+      ],
+      "observer_count": 36
+    }
+  ],
+  "analysis": {
+    "comparisons": [],
+    "paired": true,
+    "bootstrap": 10000,
+    "seed": 42
+  },
+  "base": {
+    "mean_degree": 12,
+    "s_out": 0.35,
+    "s_in": 1.0,
+    "w": 0.2,
+    "fraction": 0.2,
+    "rho": 6,
+    "kappa": 0.5,
+    "gamma": 1,
+    "theta": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "rounds": 15,
+    "llm_workers": 4,
+    "tail_rounds": 5,
+    "window": 2,
+    "read_limit": 11,
+    "cross_fan_comments": true,
+    "community_fractions": [
+      0.15,
+      0.2,
+      0.25,
+      0.4
+    ],
+    "observer_count": 50,
+    "alpha": 0.05,
+    "beta": 10,
+    "max_comments": 3,
+    "comment_alpha": 1.0,
+    "comment_beta": 9.0,
+    "nonobserver_perception": "local_proxy"
+  }
+}

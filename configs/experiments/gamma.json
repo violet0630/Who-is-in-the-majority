@@ -1,0 +1,103 @@
+{
+  "description": "γ 机制筛选与确认:G0/G05/G1/G2,15 轮;筛选 20 观察者,确认(G2 vs E0)50 观察者(探索性实验四数据源)",
+  "networks": {
+    "mode": "generate"
+  },
+  "bank": "experiments/2026-11-16/01_texts_50/bank.json",
+  "graphs": 3,
+  "repeats": 3,
+  "seeds": {
+    "network": {
+      "base": 61000,
+      "stride": 10,
+      "per": "condition_graph"
+    },
+    "profiles": {
+      "base": 62000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "position": {
+      "base": 63000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "group": {
+      "base": 64000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    }
+  },
+  "conditions": [
+    {
+      "name": "G0",
+      "gamma": 0.0
+    },
+    {
+      "name": "G05",
+      "gamma": 0.5
+    },
+    {
+      "name": "G1",
+      "gamma": 1.0
+    },
+    {
+      "name": "G2",
+      "gamma": 2.0
+    }
+  ],
+  "analysis": {
+    "comparisons": [
+      [
+        "G0",
+        "G1"
+      ],
+      [
+        "G05",
+        "G1"
+      ],
+      [
+        "G2",
+        "G1"
+      ]
+    ],
+    "paired": true,
+    "bootstrap": 10000,
+    "seed": 20261122
+  },
+  "base": {
+    "mean_degree": 12,
+    "s_out": 0.35,
+    "s_in": 1.0,
+    "w": 0.2,
+    "fraction": 0.2,
+    "rho": 6,
+    "kappa": 0.5,
+    "gamma": 1,
+    "theta": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "rounds": 15,
+    "llm_workers": 2,
+    "tail_rounds": 5,
+    "window": 2,
+    "read_limit": 11,
+    "cross_fan_comments": true,
+    "community_fractions": [
+      0.15,
+      0.2,
+      0.25,
+      0.4
+    ],
+    "observer_count": 20,
+    "alpha": 0.05,
+    "beta": 10,
+    "max_comments": 3,
+    "comment_alpha": 1.0,
+    "comment_beta": 9.0,
+    "nonobserver_perception": "local_proxy"
+  }
+}

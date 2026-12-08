@@ -1,0 +1,89 @@
+{
+  "description": "拓展一 v1:个体抵抗力/私人立场更新,R0 固定 vs R1 每轮更新,2 条件×9=18 条十轮轨迹",
+  "networks": {
+    "mode": "generate"
+  },
+  "bank": "experiments/2026-11-16/01_texts_50/bank.json",
+  "graphs": 3,
+  "repeats": 3,
+  "seeds": {
+    "network": {
+      "base": 41000,
+      "stride": 10,
+      "per": "condition_graph"
+    },
+    "profiles": {
+      "base": 42000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "position": {
+      "base": 43000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "group": {
+      "base": 44000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    }
+  },
+  "conditions": [
+    {
+      "name": "R0",
+      "attitude": true,
+      "private_update": false
+    },
+    {
+      "name": "R1",
+      "attitude": true,
+      "private_update": true
+    }
+  ],
+  "analysis": {
+    "comparisons": [
+      [
+        "R0",
+        "R1"
+      ]
+    ],
+    "paired": true,
+    "bootstrap": 10000,
+    "seed": 42
+  },
+  "base": {
+    "mean_degree": 12,
+    "s_out": 0.35,
+    "s_in": 1.0,
+    "w": 0.2,
+    "fraction": 0.2,
+    "rho": 6,
+    "kappa": 0.5,
+    "gamma": 1,
+    "theta": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "rounds": 10,
+    "llm_workers": 4,
+    "tail_rounds": 3,
+    "window": 2,
+    "read_limit": 5,
+    "cross_fan_comments": true,
+    "community_fractions": [
+      0.15,
+      0.2,
+      0.25,
+      0.4
+    ],
+    "observer_count": 50,
+    "alpha": 0.05,
+    "beta": 10,
+    "max_comments": 1,
+    "comment_alpha": 1.0,
+    "comment_beta": 9.0,
+    "nonobserver_perception": "local_proxy"
+  }
+}

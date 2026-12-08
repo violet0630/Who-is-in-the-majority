@@ -1,0 +1,112 @@
+{
+  "description": "拓展一 v2(立场表达):E0 基准(θd=-1,κ0.5),E1 θd=-2,E2 θd=0,E3 κ=1,4 条件×9=36 条十五轮轨迹(探索性实验四数据源)",
+  "networks": {
+    "mode": "generate"
+  },
+  "bank": "experiments/2026-11-16/01_texts_50/bank.json",
+  "graphs": 3,
+  "repeats": 3,
+  "seeds": {
+    "network": {
+      "base": 41000,
+      "stride": 10,
+      "per": "condition_graph"
+    },
+    "profiles": {
+      "base": 42000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "position": {
+      "base": 43000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "group": {
+      "base": 44000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    }
+  },
+  "conditions": [
+    {
+      "name": "E0"
+    },
+    {
+      "name": "E1",
+      "theta": [
+        1,
+        0,
+        -2,
+        0
+      ]
+    },
+    {
+      "name": "E2",
+      "theta": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "E3",
+      "kappa": 1.0
+    }
+  ],
+  "analysis": {
+    "comparisons": [
+      [
+        "E0",
+        "E1"
+      ],
+      [
+        "E0",
+        "E2"
+      ],
+      [
+        "E0",
+        "E3"
+      ]
+    ],
+    "paired": true,
+    "bootstrap": 10000,
+    "seed": 42
+  },
+  "base": {
+    "mean_degree": 12,
+    "s_out": 0.35,
+    "s_in": 1.0,
+    "w": 0.2,
+    "fraction": 0.2,
+    "rho": 6,
+    "kappa": 0.5,
+    "gamma": 1,
+    "theta": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "rounds": 15,
+    "llm_workers": 4,
+    "tail_rounds": 5,
+    "window": 2,
+    "read_limit": 11,
+    "cross_fan_comments": true,
+    "community_fractions": [
+      0.15,
+      0.2,
+      0.25,
+      0.4
+    ],
+    "observer_count": 50,
+    "alpha": 0.05,
+    "beta": 10,
+    "max_comments": 3,
+    "comment_alpha": 1.0,
+    "comment_beta": 9.0,
+    "nonobserver_perception": "local_proxy"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "description": "主实验二 v2(本地感知):4k×3ρ×3 网×r0=36 条十轮轨迹,v2 根规则(read_limit 11、多评论)(冻结输入见 experiments/2026-11-25-main2-v2)",
+  "networks": {
+    "mode": "generate"
+  },
+  "bank": "experiments/2026-11-16/01_texts_50/bank.json",
+  "graphs": 3,
+  "repeats": 1,
+  "seeds": {
+    "network": {
+      "base": 41000,
+      "stride": 10,
+      "per": "condition_graph"
+    },
+    "profiles": {
+      "base": 42000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "position": {
+      "base": 43000,
+      "stride": 10,
+      "per": "condition_graph_repeat"
+    },
+    "group": {
+      "base": 2026112500,
+      "stride": 10,
+      "per": "graph_repeat"
+    }
+  },
+  "conditions": [
+    {
+      "name": "k100-rho1",
+      "fraction": 0.1,
+      "rho": 1
+    },
+    {
+      "name": "k100-rho3",
+      "fraction": 0.1,
+      "rho": 3
+    },
+    {
+      "name": "k100-rho6",
+      "fraction": 0.1,
+      "rho": 6
+    },
+    {
+      "name": "k160-rho1",
+      "fraction": 0.16,
+      "rho": 1
+    },
+    {
+      "name": "k160-rho3",
+      "fraction": 0.16,
+      "rho": 3
+    },
+    {
+      "name": "k160-rho6",
+      "fraction": 0.16,
+      "rho": 6
+    },
+    {
+      "name": "k200-rho1",
+      "fraction": 0.2,
+      "rho": 1
+    },
+    {
+      "name": "k200-rho3",
+      "fraction": 0.2,
+      "rho": 3
+    },
+    {
+      "name": "k200-rho6",
+      "fraction": 0.2,
+      "rho": 6
+    },
+    {
+      "name": "k240-rho1",
+      "fraction": 0.24,
+      "rho": 1
+    },
+    {
+      "name": "k240-rho3",
+      "fraction": 0.24,
+      "rho": 3
+    },
+    {
+      "name": "k240-rho6",
+      "fraction": 0.24,
+      "rho": 6
+    }
+  ],
+  "analysis": {
+    "comparisons": [
+      [
+        "k240-rho1",
+        "k100-rho1"
+      ],
+      [
+        "k240-rho6",
+        "k240-rho1"
+      ],
+      [
+        "k240-rho6",
+        "k100-rho6"
+      ]
+    ],
+    "paired": true,
+    "bootstrap": 10000,
+    "seed": 42
+  },
+  "base": {
+    "mean_degree": 12,
+    "s_out": 0.35,
+    "s_in": 1.0,
+    "w": 0.2,
+    "fraction": 0.2,
+    "rho": 6,
+    "kappa": 0.5,
+    "gamma": 1,
+    "theta": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "rounds": 10,
+    "llm_workers": 4,
+    "tail_rounds": 3,
+    "window": 2,
+    "read_limit": 11,
+    "cross_fan_comments": true,
+    "community_fractions": [
+      0.15,
+      0.2,
+      0.25,
+      0.4
+    ],
+    "observer_count": 50,
+    "alpha": 0.05,
+    "beta": 10,
+    "max_comments": 3,
+    "comment_alpha": 1.0,
+    "comment_beta": 9.0,
+    "nonobserver_perception": "local_proxy"
+  }
+}

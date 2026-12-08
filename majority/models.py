@@ -103,7 +103,10 @@ class RunConfig:
         values = {k: v for k, v in mapping.items() if k in fields}
         stance = values.get("advocate_stance", cls.advocate_stance)
         if isinstance(stance, str):
-            values["advocate_stance"] = Stance(stance)
+            mapping = {"oppose": Stance.OPPOSE, "support": Stance.SUPPORT}
+            if stance not in mapping:
+                raise ValueError(f"Unknown stance {stance!r}; use 'oppose' or 'support'")
+            values["advocate_stance"] = mapping[stance]
         return cls(**values)
 
     def __post_init__(self) -> None:

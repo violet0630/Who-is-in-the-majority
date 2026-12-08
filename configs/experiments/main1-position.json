@@ -1,0 +1,90 @@
+{
+  "description": "主实验一:少数派位置 TH/TL/U0,3 冻结网络×3 组×3 位置=27 条十轮轨迹(冻结输入见 experiments/2026-11-16/03_positions)",
+  "networks": {
+    "mode": "frozen-main",
+    "dir": "experiments/2026-11-16/03_positions"
+  },
+  "bank": "experiments/2026-11-16/01_texts_50/bank.json",
+  "graphs": 3,
+  "repeats": 3,
+  "seeds": {
+    "group": {
+      "base": 18000,
+      "stride": 0,
+      "graph_stride": 10,
+      "repeat_stride": 1,
+      "per": "graph_repeat"
+    }
+  },
+  "conditions": [
+    {
+      "name": "TH",
+      "position": "TH",
+      "group_family": "positions"
+    },
+    {
+      "name": "TL",
+      "position": "TL",
+      "group_family": "positions"
+    },
+    {
+      "name": "U0",
+      "position": "U0",
+      "group_family": "positions"
+    }
+  ],
+  "analysis": {
+    "comparisons": [
+      [
+        "TH",
+        "TL"
+      ],
+      [
+        "TH",
+        "U0"
+      ],
+      [
+        "TL",
+        "U0"
+      ]
+    ],
+    "paired": true,
+    "bootstrap": 10000,
+    "seed": 2026111601
+  },
+  "base": {
+    "mean_degree": 12,
+    "s_out": 0.35,
+    "s_in": 1.0,
+    "w": 0.2,
+    "fraction": 0.2,
+    "rho": 6,
+    "kappa": 0.5,
+    "gamma": 1,
+    "theta": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "rounds": 10,
+    "llm_workers": 4,
+    "tail_rounds": 3,
+    "window": 2,
+    "read_limit": 5,
+    "cross_fan_comments": true,
+    "community_fractions": [
+      0.15,
+      0.2,
+      0.25,
+      0.4
+    ],
+    "observer_count": 50,
+    "alpha": 0.05,
+    "beta": 10,
+    "max_comments": 1,
+    "comment_alpha": 1.0,
+    "comment_beta": 9.0,
+    "nonobserver_perception": "local_proxy"
+  }
+}
