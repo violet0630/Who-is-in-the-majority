@@ -1,0 +1,12 @@
+{
+  "task_id": "g1-r6-TL",
+  "graph": 1,
+  "repeat": 6,
+  "branch": "TL",
+  "group_seed": 18016,
+  "network": "experiments/2026-11-16/03_positions/network-1.json",
+  "prepared": "inputs/g1-r6_positions.json",
+  "prepared_sha256": "1f28a25df835f2321693c5d672a6be367db03d8e52c7bc1276f0b99bd581b5d5",
+  "phase": "remaining",
+  "paired_position_valid": true
+}

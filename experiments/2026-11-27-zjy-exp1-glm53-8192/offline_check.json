@@ -1,0 +1,15 @@
+{
+  "status": "offline_smoke_passed",
+  "API_calls": 0,
+  "simulated_runs": 4,
+  "rounds_per_run": 10,
+  "tail_rounds": [
+    8,
+    9,
+    10
+  ],
+  "multi_message_author_rounds": 26,
+  "reads_of_11": 288,
+  "local_state_changes": 125,
+  "research_results": false
+}

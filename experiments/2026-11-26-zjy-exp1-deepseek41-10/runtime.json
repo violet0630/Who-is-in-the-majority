@@ -1,0 +1,8 @@
+{
+  "base_url": "https://api.kakouai.top/v1",
+  "model": "glm-5.3-flash",
+  "max_tokens": 8192,
+  "thinking": "enabled",
+  "temperature": 0,
+  "reasoning_effort": "low"
+}

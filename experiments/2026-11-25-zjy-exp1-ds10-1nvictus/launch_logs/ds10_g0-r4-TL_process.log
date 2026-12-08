@@ -1,0 +1,152 @@
+
+=== 2026-11-26T16:43:41 cache-rescue g0-r4-TL ===
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 1: g0-r4-TL, verified prefix=5/10, saved responses=250
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+Non-transient LLM failure; stopping to protect experiment
+Traceback (most recent call last):
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 259, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 238, in main
+    output = attempt(args.task, next_id + i)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 184, in attempt
+    result = study.run_one(
+        network,
+    ...<3 lines>...
+        frozen['settings'], task['group_seed'], task['branch'], dest, True,
+    )
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\majority_study.py", line 547, in run_one
+    for record in simulation.run():
+                  ~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\majority\simulation.py", line 157, in run
+    yield self.step()
+          ~~~~~~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\majority\simulation.py", line 134, in step
+    results = dict(zip(active, pool.map(self.perception.estimate, requests)))
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\ASUS\anaconda3\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\majority_study.py", line 172, in estimate
+    return self.llm.estimate(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\majority_study.py", line 302, in estimate
+    parsed, completion = self.chat.request("perception", payload, parse, temperature=0,
+                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        context={"run_id": self.run_id, "node": request.node, "round": request.current.round,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 "schema_attempt": attempt})
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\majority_study.py", line 217, in request
+    return self._request_once(prompt, payload, parse, temperature=temperature, context=context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 146, in safe_once
+    return original_once(self, prompt, payload, parse, temperature=temperature, context=context)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\majority_study.py", line 253, in _request_once
+    raise LLMError(f"{prompt}: {type(exc).__name__}; see audit log") from None
+majority.llm.LLMError: perception: InternalServerError; see audit log
+
+=== 2026-11-26T17:08:01 cache-rescue g0-r4-TL ===
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 2: g0-r4-TL, verified prefix=5/10, saved responses=525
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+Retry after 600s using all responses saved so far...
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 3: g0-r4-TL, verified prefix=5/10, saved responses=800
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+Retry after 600s using all responses saved so far...
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 4: g0-r4-TL, verified prefix=5/10, saved responses=1075
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+STOP: hit 3 retry attempts. All calls and partial trajectories preserved; no scheduled batch started.
+
+=== 2026-11-26T17:34:20 cache-rescue g0-r4-TL ===
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 5: g0-r4-TL, verified prefix=5/10, saved responses=1347
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+Retry after 600s using all responses saved so far...
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 6: g0-r4-TL, verified prefix=5/10, saved responses=1622
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+Retry after 600s using all responses saved so far...
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 7: g0-r4-TL, verified prefix=5/10, saved responses=1896
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+STOP: hit 3 retry attempts. All calls and partial trajectories preserved; no scheduled batch started.
+
+=== 2026-11-26T18:05:31 cache-rescue g0-r4-TL ===
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 8: g0-r4-TL, verified prefix=5/10, saved responses=2170
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+Retry after 600s using all responses saved so far...
+NOTE: partial gzip ended at trajectory.partial.jsonl.gz: EOFError
+ATTEMPT 9: g0-r4-TL, verified prefix=5/10, saved responses=2441
+g0-r4-TL round=1/10 Q=0.180 J=0.200
+g0-r4-TL round=2/10 Q=0.240 J=0.400
+g0-r4-TL round=3/10 Q=0.360 J=0.520
+g0-r4-TL round=4/10 Q=0.520 J=0.660
+g0-r4-TL round=5/10 Q=0.540 J=0.620
+API FAILURE: perception: InternalServerError; see audit log
+Retry after 600s using all responses saved so far...
+Traceback (most recent call last):
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 274, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 252, in main
+    output = attempt(args.task, next_id + i)
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 151, in attempt
+    verify_gateway()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\Desktop\Who-is-in-the-majority ， GitHub\Who-is-in-the-majority\scripts\rescue_exp1_ds10.py", line 126, in verify_gateway
+    raise RuntimeError('DEEPSEEK_MODEL changed; stopping')
+RuntimeError: DEEPSEEK_MODEL changed; stopping

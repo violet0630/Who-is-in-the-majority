@@ -1,0 +1,12 @@
+g0-r5-U0 round=1/10 Q=0.040 J=0.020
+g0-r5-U0 round=2/10 Q=0.100 J=0.100
+g0-r5-U0 round=3/10 Q=0.120 J=0.180
+g0-r5-U0 round=4/10 Q=0.100 J=0.340
+g0-r5-U0 round=5/10 Q=0.120 J=0.400
+g0-r5-U0 round=6/10 Q=0.100 J=0.320
+API retry: status=None wait=1.0s attempt=2
+g0-r5-U0 round=7/10 Q=0.080 J=0.240
+g0-r5-U0 round=8/10 Q=0.100 J=0.360
+g0-r5-U0 round=9/10 Q=0.140 J=0.460
+g0-r5-U0 round=10/10 Q=0.140 J=0.480
+{"status": "finished_pending_audit", "task": "g0-r5-U0"}

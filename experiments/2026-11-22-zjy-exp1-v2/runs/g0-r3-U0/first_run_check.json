@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "task": "g0-r3-U0",
+  "rounds": 15,
+  "tail_rounds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "tail": {
+    "perceived_majority": 0.28,
+    "feed_majority": 0.548,
+    "public_conformity": 0.06,
+    "opponent_silence": 0.764
+  },
+  "statuses": {
+    "ok": 737,
+    "invalid_response": 2,
+    "api_error": 1
+  },
+  "usage": {
+    "actual_requests": 740,
+    "prompt_tokens": 5599172,
+    "completion_tokens": 63010,
+    "cached_input_tokens": 2564733,
+    "missing_usage": 1
+  },
+  "response_models": {
+    "deepseek-flash": 739,
+    "unavailable": 1
+  },
+  "multi_message_author_rounds": 250,
+  "nonobserver_state_changes": 11978
+}
