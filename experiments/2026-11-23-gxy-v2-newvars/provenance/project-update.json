@@ -1,0 +1,34 @@
+{
+  "operations": [
+    {
+      "from_revision": 744,
+      "to_revision": 745,
+      "start": "doxcnHT00NeTCK7JD388eb6GNgh",
+      "end": "doxcnVNjQzoN9GUUv4vmGKsk4b3",
+      "content": "<p><b>gxy｜v1、v2 拓展实验完整方案与结果</b></p>\n<p>v1 与 v2 分别使用独立规则、协议和结果目录。两份完整报告均含实验设计、LaTeX 公式、条件均值、全指标对比、图片和现实解释。</p>\n<p><a href=\"https://zcn275yyetuw.feishu.cn/docx/Ifeidw7zPoYi92xPLBKc9JSwnOj\">v1 完整报告</a>：108 条十轮轨迹，研究私人立场更新、反馈机制与网络结构。私人更新的四指标联合 Holm 校正均为 1.0000，反馈与网络 Q 的比较尚未通过原分析的多重校正。</p>\n<p><a href=\"https://zcn275yyetuw.feishu.cn/docx/EHUsdAUZKoDRFSxpXPNcveMsnEV\">v2 完整报告</a>：16 个变量、60 个唯一条件批次、540 条完整十五轮轨迹，已独立从原始记录复算。既有六变量使用50名观察者，新增十变量使用36名观察者；全部条件、比较区间、收敛、网络机制、38张图和原生LaTeX公式已纳入同一报告。</p>\n<p>v2 的主要推进是私人立场表达、强立场者普及与评论扩散通道：提高 <latex>\\kappa</latex> 时，Q由82.13%降至17.82%；强立场占比由25%升至100%时，Q由55.74%降至36.54%；关闭评论借用原帖受众，Q下降10.31、J下降18.58个百分点。不同观察者规模分别比较。</p>\n<p>作者重复曝光的24对冻结输入保留为后续隔离“声量与人数”的候选协议。主实验二与位置主线分别归属wzt、zjy，结果见各自正式结果段落。</p>"
+    },
+    {
+      "from_revision": 745,
+      "to_revision": 746,
+      "start": "doxcnQadH346Jhuoi7iarKPOnNe",
+      "end": "doxcnQadH346Jhuoi7iarKPOnNe",
+      "content": "<p><b>根规则三：评论是有上限的多消息行动</b>　基准保留是否发言与是否评论的两层门控。选择评论后，<latex>u\\sim\\operatorname{Beta}(1,9)</latex>，<latex>K=\\min(1+\\operatorname{Binomial}(2,u),|T|)</latex>，对应最多3条评论。目标无放回抽取，数量不足时截断，目标为空时回退原创；各评论独立生成消息ID、方向、受众与通知。同轮统一发布，再更新判断和反馈以决定下一轮行动。v2完整网格已核验消息、作者、阅读、通知与四项结果指标。</p>"
+    },
+    {
+      "from_revision": 746,
+      "to_revision": 747,
+      "start": "doxcnZ81exEFXFXP3ybl8SRQXKb",
+      "end": "doxcnK9schIJDBGmlgi1j7VPT9d",
+      "content": "<h3>2026.11.23 gxy｜v2 拓展机制网格完整结果</h3>\n<p>本轮16个拓展变量已全部完成，共60个唯一条件批次、540条十五轮轨迹。模型请求均为deepseek-v4-flash，私人立场固定；全部新增351条和既有189条已独立复算。<a href=\"https://zcn275yyetuw.feishu.cn/docx/EHUsdAUZKoDRFSxpXPNcveMsnEV\">v2 完整报告</a>已覆盖全部方案、数据、38张图、原生LaTeX公式、机制解释和现实故事。</p>\n<p>50人网格中，<latex>\\kappa</latex>从0升至1.5时，Q由82.13%降至17.82%，C由6.22%降至1.38%；<latex>\\theta_d</latex>从−3到0时，Q由27.82%升至54.09%，变化主要伴随原创与评论的重新分配。36人网格中，强立场占比提高形成单调下降的Q；关闭评论借用原帖受众，Q和J分别下降10.31、18.58个百分点。</p>\n<p><latex>\\gamma</latex>、窗口、阅读预算、评论上限、Beta分布、关注异质性、密度与社群构成均已纳入完整结果。报告区分局部平台与单轨迹波动，逐项连接“私人信号—公开表达—传播入口—阅读历史—人数判断”；已观察的结果与后续待验证的故事分别陈述。</p>"
+    },
+    {
+      "from_revision": 747,
+      "to_revision": 748,
+      "block_id": "doxcncdLYgrOqPqBXCqcDnLrQAg",
+      "content": "<p>作者重复曝光的24对冻结输入保留为后续隔离“声量与人数”的候选协议。主实验二与位置主线分别归属wzt（lrf-feature-wzt）、zjy（zjy/exp1-position-analysis），结果见各自正式结果段落。</p>"
+    }
+  ],
+  "verified_revision": 748,
+  "verified": true,
+  "progress_text_verified": true
+}

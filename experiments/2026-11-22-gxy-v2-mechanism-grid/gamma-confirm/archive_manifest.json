@@ -1,0 +1,174 @@
+{
+  "files": [
+    {
+      "path": "inference.json",
+      "bytes": 3101,
+      "sha256": "16ebbca2e876060e11d3ecf1ef8fcba5c88ee15555a7f1f8d39f9ea656454a35"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 2576,
+      "sha256": "d4ffd4a78ee3630cb48e53e00171d0e288f9700752571c18f6dc71221371b7ad"
+    },
+    {
+      "path": "report.md",
+      "bytes": 382,
+      "sha256": "403f53a695e0c905ee7d9fc21c083e2ab157a437d20a9a0a9ab855decce104fb"
+    },
+    {
+      "path": "results.json",
+      "bytes": 105932,
+      "sha256": "ae047136fd871a953366d5a7650941d7477c4e90bfd86c6c165034e6d096368e"
+    },
+    {
+      "path": "runs/G2-g0-r0/calls.jsonl",
+      "bytes": 18692202,
+      "sha256": "1227540bab99e9167fdaf7d801a79f0b0fa1f2862c7dd0ad0a55d004e3645c26"
+    },
+    {
+      "path": "runs/G2-g0-r0/result.json",
+      "bytes": 10954,
+      "sha256": "1b822f976f06a8166875cb39ae5e7ea77aa898ef66136944e2458fcec1d56dda"
+    },
+    {
+      "path": "runs/G2-g0-r0/trajectory.jsonl.gz",
+      "bytes": 2518647,
+      "sha256": "2a7b3d6c373dd1693c39eac18dd1f553babd2b2422451d4858b70996ec83a749"
+    },
+    {
+      "path": "runs/G2-g0-r1/calls.jsonl",
+      "bytes": 19621988,
+      "sha256": "f5c7eda387e1111abc6c3dfc3c4826e599e67ba4288854c67ba650850c7b88f2"
+    },
+    {
+      "path": "runs/G2-g0-r1/result.json",
+      "bytes": 10910,
+      "sha256": "81d08206b6797ff66e9f2af3ab2b5ed94643871c6c22591841450d04948dd697"
+    },
+    {
+      "path": "runs/G2-g0-r1/trajectory.jsonl.gz",
+      "bytes": 2649032,
+      "sha256": "2266d7fa655171b799bd5f57bd62968279568c6c69aa1529fe9c79be4d90acc7"
+    },
+    {
+      "path": "runs/G2-g0-r2/calls.jsonl",
+      "bytes": 19195511,
+      "sha256": "5168b61b6b969ac610e31c0e6c8796f00049ac544552f38f3ed4a1eee03fb7b4"
+    },
+    {
+      "path": "runs/G2-g0-r2/result.json",
+      "bytes": 10952,
+      "sha256": "cad5350df85d82fc36eae68dff716a0c42cd0c4343c245f36cfc788c6bba5f96"
+    },
+    {
+      "path": "runs/G2-g0-r2/trajectory.jsonl.gz",
+      "bytes": 2514220,
+      "sha256": "9d3798c38a77a4fdac80ad1ad51e6298e55636c9f9d0d224fb61e5a302cecd47"
+    },
+    {
+      "path": "runs/G2-g1-r0/calls.jsonl",
+      "bytes": 19158168,
+      "sha256": "7fdb448d61754ca8f3632d8e5b9b8fa7d494aa27fd142ed66004d97ce8c9a35b"
+    },
+    {
+      "path": "runs/G2-g1-r0/result.json",
+      "bytes": 10988,
+      "sha256": "d5d429072d2b71623f016e67a0f5e3e02d83b8b092f22f01ecaab5b1b6a6ff75"
+    },
+    {
+      "path": "runs/G2-g1-r0/trajectory.jsonl.gz",
+      "bytes": 2563367,
+      "sha256": "78e14cda8c4202b898de922613d17e2bfbbc2df1167c6502a40a0c73e46ce82d"
+    },
+    {
+      "path": "runs/G2-g1-r1/calls.jsonl",
+      "bytes": 19170012,
+      "sha256": "d494356c3c32497fe3658814bac4e47c258e5b748f25109c08e47263e53db2a5"
+    },
+    {
+      "path": "runs/G2-g1-r1/result.json",
+      "bytes": 10917,
+      "sha256": "b4d1c075fdb55f5a579583298ae8b38d489e4b52fdd4803b7f22774b5d34c2ed"
+    },
+    {
+      "path": "runs/G2-g1-r1/trajectory.jsonl.gz",
+      "bytes": 2556729,
+      "sha256": "8fefdeca32b112e8da544a6decf659fd8ac090bb09a6a9a487be7bc7e206bb70"
+    },
+    {
+      "path": "runs/G2-g1-r2/calls.jsonl",
+      "bytes": 18738221,
+      "sha256": "8b0e82eaf023aff9970923db8c6e9288c6b298deee3ce446532c60aa20a18ee1"
+    },
+    {
+      "path": "runs/G2-g1-r2/result.json",
+      "bytes": 10965,
+      "sha256": "177f05dba80e0b0cfa06e3e84ebba608c4a9eaf3976bf28d10fc0a32c0ad8a27"
+    },
+    {
+      "path": "runs/G2-g1-r2/trajectory.jsonl.gz",
+      "bytes": 2522041,
+      "sha256": "39947e39089ca7d6ac1f01024d93982681e4a5240bf0cb3211bc19a3df44923e"
+    },
+    {
+      "path": "runs/G2-g2-r0/calls.jsonl",
+      "bytes": 18071020,
+      "sha256": "bf62b2ba002fc46231f3ab0d0b020dcc40b4c5c2bf8d6b5286cef2d0d9787f63"
+    },
+    {
+      "path": "runs/G2-g2-r0/result.json",
+      "bytes": 10947,
+      "sha256": "8e52121b35a9ffa33678a8680e42f1f9700c3e4e66507d0c6584776a58875964"
+    },
+    {
+      "path": "runs/G2-g2-r0/trajectory.jsonl.gz",
+      "bytes": 2536186,
+      "sha256": "258504c536769218c0edcf93fe0c6545c49db376ecf72f73bf1f4ce727fcdeb5"
+    },
+    {
+      "path": "runs/G2-g2-r1/calls.jsonl",
+      "bytes": 18368748,
+      "sha256": "f3675fc740e8ec4a240e875f3add0f1618d6aa0c9b234907cb0df61935b863c0"
+    },
+    {
+      "path": "runs/G2-g2-r1/result.json",
+      "bytes": 10862,
+      "sha256": "99c88576d6e81465dd6ae29dcab0a05b4984497040730a0b5ee1c206d176cb7b"
+    },
+    {
+      "path": "runs/G2-g2-r1/trajectory.jsonl.gz",
+      "bytes": 2524544,
+      "sha256": "890b92299055a60711ad4f74db982b287b3592ade64ea0ec2d9a343e25a102a3"
+    },
+    {
+      "path": "runs/G2-g2-r2/calls.jsonl",
+      "bytes": 29959516,
+      "sha256": "cb12e37b73e19e35485882ed624a1a0a6d9bada764c4521098966ff8311f1173"
+    },
+    {
+      "path": "runs/G2-g2-r2/trajectory.partial.jsonl.gz",
+      "bytes": 2200202,
+      "sha256": "7b96558a565e26a39b5f70fde57d9caf6e05a798d1d67f9f921fb1608595268b"
+    },
+    {
+      "path": "runs/G2-g2-r2-retry1/calls.jsonl",
+      "bytes": 17643060,
+      "sha256": "cff838091dda4173309cbced029b9d7f6cdbca7c41858ff9bbd24994229aabd5"
+    },
+    {
+      "path": "runs/G2-g2-r2-retry1/result.json",
+      "bytes": 10910,
+      "sha256": "14a5d7384ce2d09c27bda87accb5976d027feeced7ba9c53435a8077feaf064e"
+    },
+    {
+      "path": "runs/G2-g2-r2-retry1/trajectory.jsonl.gz",
+      "bytes": 2557038,
+      "sha256": "177772f289880d947cf922200a90fd71814770eca4385f6b829b44147e0aaf97"
+    },
+    {
+      "path": "summary.csv",
+      "bytes": 274,
+      "sha256": "aba6e02ec840d2f01a15fa63b8c366d14a24c96690335d1edecb630a3e3f039d"
+    }
+  ]
+}

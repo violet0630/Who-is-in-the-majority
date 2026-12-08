@@ -2,6 +2,27 @@
 
 # Who is in the majority?
 
+## 2026-11-16 三步实验
+
+已完成50条原创/200条评论、N=100初始化搜索，以及N=1000、50名观察者、27组10轮的连接位置实验。TH末3轮误判均值46.5%，选作后续位置初始化；TH−TL为+7.5个百分点，95% CI [+2.4,+13.2]，Holm p=0.1172。
+
+- [三步实验结果与结论（Markdown）](docs/三步实验结果与结论.md)
+- [完整实验归档与复现](experiments/2026-11-16/README.md)
+- [选定初始化](configs/initialized_20261116.json)
+
+## 三项拓展实验
+
+三项拓展的方案、规则、公式、图表与结果按版本独立记录。
+
+- [v1 完整报告](docs/拓展实验方案与结果-v1.md) 包含私人立场更新、反馈机制、网络环境，共 108 条十轮轨迹。[飞书阅读](https://zcn275yyetuw.feishu.cn/docx/Ifeidw7zPoYi92xPLBKc9JSwnOj)
+- [v2 完整报告](docs/拓展实验方案与结果.md) 包含立场表达参数、反馈机制、网络环境，共 126 条十五轮轨迹。[飞书阅读](https://zcn275yyetuw.feishu.cn/docx/EHUsdAUZKoDRFSxpXPNcveMsnEV)
+
+各版本报告给出完整运行身份、推断边界和复核入口。协议和实验归档保存在相应结果目录。
+
+安装实验依赖使用`python -m pip install -e ".[experiments]"`；核对保存结果使用`python -m scripts.verify_results`，重建图表与汇总使用`python -m scripts.summarize_study`。API配置见`.env.example`，实际密钥只在本地提供。
+
+以下为基础框架使用说明。
+
 多数幻觉与公开表达实验。数据结构、轮次语义和扩展边界见 [DESIGN.md](DESIGN.md)。
 
 当前设定写在 `configs/study.json`：**2024 年美国总统大选投票前，少数倡议者反对特朗普当选，其余节点初始支持**；私人立场在主实验中固定。LLM 输出始终是“支持特朗普当选的人数比例”，多数幻觉统计检查是否误认为反对者占多数。
@@ -77,8 +98,8 @@ python -m majority run --network runs/networks/network-0.json --bank runs/candid
 
 空阅读保留在观测分母中且 J 计为 0；沿用感知照常进入 Qill，另统计 `carried_forward`。恰好 0.5 不算任一方多数。描述性判断分布与误差不等于成组实验差异的置信区间。
 
-## 待实现
+## 当前仍待实现
 
-种子高低配对搜索、预试拟合、预筛与 k 网格补测、成组 bootstrap/Holm、绘图、推荐曝光和私人态度更新。网络与 LLM 管线已实现，这些研究阶段仍保留明确边界。
+三项拓展所需的种子配对、成组 bootstrap/Holm、绘图和私人态度更新已经由拓展脚本落地。基础包仍保留明确边界：`majority.preparation.calibrate()` 尚未实现，基础 CLI 也没有把预试拟合、正式预筛、k 网格补测和推荐曝光编排成一条通用流水线。拓展实验使用冻结协议和独立入口，不把这些未实现的基础接口宣称为已完成。
 
 兼容接口参考：[OpenAI Chat Completions](https://developers.openai.com/api/reference/python/resources/chat/subresources/completions/methods/create)。

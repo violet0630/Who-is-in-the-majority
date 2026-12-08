@@ -75,11 +75,33 @@ class Simulation:
         )
 
     def _prepare_messages(self, round: int, decisions: tuple[Decision, ...]) -> tuple[Message, ...]:
-        return tuple(
-            make_message(self.branch, node, round, decision, self.network, self.bank,
-                         self.messages, self.config, self.streams.for_event(node, round, "text"))
-            for node, decision in enumerate(decisions) if decision.action != Action.SILENT
-        )
+        messages = []
+        for node, decision in enumerate(decisions):
+            if decision.action == Action.SILENT:
+                continue
+            comments = decision.comments
+            if not comments and decision.action in (Action.AGREE, Action.DISAGREE):
+                if decision.target_id is None:
+                    raise ValueError("评论决策必须包含 target_id")
+                comments = ((decision.action, decision.target_id, decision.public_stance),)
+            if comments:
+                for slot, comment in enumerate(comments):
+                    if isinstance(comment, tuple):
+                        action, target_id, public_stance = comment
+                    else:
+                        action, target_id, public_stance = comment.action, comment.target_id, comment.public_stance
+                    message_decision = replace(decision, action=action, target_id=target_id,
+                                               public_stance=public_stance, comments=())
+                    messages.append(make_message(
+                        self.branch, node, round, message_decision, self.network, self.bank,
+                        self.messages, self.config,
+                        self.streams.for_event(node, round, f"text:{slot}"), slot))
+            else:
+                messages.append(make_message(
+                    self.branch, node, round, decision, self.network, self.bank,
+                    self.messages, self.config,
+                    self.streams.for_event(node, round, "text")))
+        return tuple(messages)
 
     def _view(self, ids: tuple[str, ...]) -> tuple[ViewedMessage, ...]:
         messages = (self.messages[id] for id in ids)
@@ -115,6 +137,14 @@ class Simulation:
             reading = readings[node]
             result = results.get(node)
             after = replace(before, perceived_support=result.support) if result else before
+            if result is not None and self.config.private_update and result.new_stance is not None:
+                # new_stance 为 None 的节点（如非观察者）不更新；观察者缺字段由感知解析层保证
+                # （attitude 提示词解析强制四字段），非法值在此拦截。
+                if type(result.new_stance) is not int or result.new_stance not in (1, -1):
+                    raise ValueError("私人立场更新必须是整数 1 或 -1")
+                if node not in self.advocates:
+                    after = replace(after, stance=Stance(result.new_stance))
+            # private_update=False 时按设计忽略 new_stance（拓展一 R0 坚持条件）
             replies = notifications[node]
             agree = sum(message.action == Action.AGREE for message in replies)
             after = update_feedback(after, agree, len(replies) - agree, self.config.alpha)
