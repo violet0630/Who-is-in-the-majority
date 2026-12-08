@@ -73,18 +73,38 @@ class Coefficients:
 
 @dataclass(frozen=True)
 class RunConfig:
+    """仿真运行配置。
+
+    类默认值是基础行为(单评论、阅读上限 5);v2 实验取值
+    (read_limit=11、max_comments=3、comment Beta(1,9) 等)必须经
+    configs/*.json 显式注入,不进入框架默认值。
+    """
     rounds: int = 20
     window: int = 2
-    read_limit: int = 11
+    read_limit: int = 5
     alpha: float = 0.05
     rho: float = 1.0
     cross_fan_comments: bool = True
     advocate_stance: Stance = Stance.OPPOSE
-    max_comments: int = 3
+    max_comments: int = 1
     comment_alpha: float = 1.0
     comment_beta: float = 9.0
     private_update: bool = False
     nonobserver_perception: str = "local_proxy"
+
+    @classmethod
+    def from_mapping(cls, mapping: dict) -> "RunConfig":
+        """从 config JSON 字典显式构造配置,键名与 dataclass 字段一致。
+
+        未知键静默忽略(配置文件可能携带实验元数据);advocate_stance
+        接受 "oppose"/"support" 字符串或 Stance 枚举。
+        """
+        fields = {f for f in cls.__dataclass_fields__}
+        values = {k: v for k, v in mapping.items() if k in fields}
+        stance = values.get("advocate_stance", cls.advocate_stance)
+        if isinstance(stance, str):
+            values["advocate_stance"] = Stance(stance)
+        return cls(**values)
 
     def __post_init__(self) -> None:
         if self.nonobserver_perception not in ("local_proxy", "observer_mean"):

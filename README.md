@@ -21,6 +21,24 @@
 
 安装实验依赖使用`python -m pip install -e ".[experiments]"`；核对保存结果使用`python -m scripts.verify_results`，重建图表与汇总使用`python -m scripts.summarize_study`。API配置见`.env.example`，实际密钥只在本地提供。
 
+## 主实验二与探索性实验
+
+- **主实验二**(人数 k × 发言积极性 ρ,TH 位置):v1 网格 108 条十轮轨迹(人数端点差 +37.01pp、积极性 +19.81pp、交互 +23.04pp,Holm p=0.0117)见 [experiments/2026-11-21-gxy-main2](experiments/2026-11-21-gxy-main2/);v2 本地感知 36 条见 [experiments/2026-11-25-main2-v2](experiments/2026-11-25-main2-v2/);交接与执行说明见 [docs/主实验二交接说明.md](docs/主实验二交接说明.md)、[docs/主实验二-v2-36次执行说明.md](docs/主实验二-v2-36次执行说明.md)。
+- **探索性实验三**(观察节点均值广播,36 条十轮):人数端点差 +53.04pp、积极性 +28.56pp、交互 +44.67pp,最高条件 Qill=78.44%;归档 [experiments/2026-11-28-main2-observer-mean](experiments/2026-11-28-main2-observer-mean/),方案见 [docs/观察节点均值方案与待办.md](docs/观察节点均值方案与待办.md)。
+- **探索性实验二**(少数派位置 TH/TL/U0):主实验一复核与 63 条补充验证归档在 [experiments/2026-11-21-gxy-exp1](experiments/2026-11-21-gxy-exp1/);v2 位置实验 63 任务冻结输入(未运行)在 [experiments/2026-11-22-zjy-exp1-v2](experiments/2026-11-22-zjy-exp1-v2/);离线分析与观察者追踪见 [experiments/2026-11-20-zjy-position-analysis](experiments/2026-11-20-zjy-position-analysis/)、[experiments/2026-11-20-zjy-observer-trace](experiments/2026-11-20-zjy-observer-trace/)。
+
+### 已知数据缺口
+
+wzt 的「记忆比例法对照」实验(36 条十轮轨迹,λ=0.1,0 次 API 调用;最高条件 k=240/ρ=6 下 Qill 69.56% vs LLM 版 78.44%)目前只存在于王梓童本地目录,尚未上传本仓库,见飞书推进文档 2026-11-28 小节。补齐后应归档为 `experiments/2026-11-28-main2-memory-proportion/`。
+
+## 合并历史(2026-12-08)
+
+main 由三条实验线合并而成:gxy 线(框架与 v2 规则、主实验一、三项拓展 108+126 条、v2 十六变量网格 540 条)、wzt 线(主实验二与观察者均值实验)、zjy 线(位置分析与补充验证)。合并采用并集决议:框架核心文件(llm/models/simulation/behavior/feed 等)保留全部特性(网关兼容、trust_env 修复、非思考运行时守卫、attitude 提示、private_update、observer_mean 感知模式),框架 `RunConfig` 默认值保持基础态(read_limit=5、max_comments=1),v2 实验取值只经 configs/*.json 注入。各线历史运行器保留在对应实验归档目录。
+
+### 数据归档形式
+
+gxy/zjy 线轨迹为 `trajectory*.jsonl.gz`,wzt 线主实验二轨迹为 zip 包(见各目录内清单);两者内容等价(逐轮记录+调用日志),复现时按目录内 README/清单解压。全部实验目录的冻结输入、协议与 sha256 校验清单一并归档。
+
 以下为基础框架使用说明。
 
 多数幻觉与公开表达实验。数据结构、轮次语义和扩展边界见 [DESIGN.md](DESIGN.md)。

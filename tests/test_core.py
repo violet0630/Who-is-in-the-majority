@@ -48,8 +48,10 @@ class CoreTests(unittest.TestCase):
             self.assertEqual(decision.probabilities.agree + decision.probabilities.disagree, 0)
             self.assertAlmostEqual(sum(asdict(decision.probabilities).values()), 1)
 
-    def test_v2_read_limit_and_comment_count_bounds(self):
-        self.assertEqual(RunConfig().read_limit, 11)
+    def test_basic_defaults_and_v2_comment_bounds(self):
+        # 框架默认值保持基础态(阅读上限 5、单评论);v2 取值经配置注入。
+        self.assertEqual(RunConfig().read_limit, 5)
+        self.assertEqual(RunConfig().max_comments, 1)
         target_messages = tuple(self.original(f"target-{i}", author=i + 1) for i in range(5))
         config = replace(self.config, max_comments=3, comment_alpha=9, comment_beta=1)
         counts = []
