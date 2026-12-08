@@ -191,4 +191,4 @@ def open_client(config: LLMConfig, api_key: str) -> OpenAI:
     # 显式禁用 trust_env，绕过系统代理。
     transport = httpx.Client(trust_env=False, timeout=config.timeout)
     return OpenAI(api_key=api_key, base_url=config.base_url,
-                  http_client=transport, max_retries=0)
+                  http_client=transport, timeout=config.timeout, max_retries=0)
